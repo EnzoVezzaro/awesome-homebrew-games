@@ -1,6 +1,6 @@
 # Homebrew discovery report
 
-Last checked: 2026-12-04
+Last checked: 2026-12-05
 
 ## New candidates
 
@@ -8,51 +8,51 @@ No new candidates today.
 
 ## Most starred GitHub projects
 
-Top 50 of 2151 repositories found across all GitHub queries.
+Top 50 of 2193 repositories found across all GitHub queries.
 
 | Project | Stars | URL |
 | --- | --- | --- |
-| pyxel | 18703 | https://github.com/kitao/pyxel |
-| OpenEmu | 17891 | https://github.com/OpenEmu/OpenEmu |
+| pyxel | 18708 | https://github.com/kitao/pyxel |
+| OpenEmu | 17889 | https://github.com/OpenEmu/OpenEmu |
 | gb-studio | 9479 | https://github.com/chrismaltby/gb-studio |
-| TIC-80 | 6236 | https://github.com/nesbox/TIC-80 |
+| TIC-80 | 6241 | https://github.com/nesbox/TIC-80 |
 | awesome-PICO-8 | 3097 | https://github.com/pico-8/awesome-PICO-8 |
-| cloud-game | 2485 | https://github.com/giongto35/cloud-game |
+| cloud-game | 2484 | https://github.com/giongto35/cloud-game |
 | retrom | 2111 | https://github.com/JMBeresford/retrom |
 | PixelVision8 | 1782 | https://github.com/PixelVision8/PixelVision8 |
-| wasm4 | 1550 | https://github.com/aduros/wasm4 |
-| overdrive | 1475 | https://github.com/MyLuxy/overdrive |
-| RetroDECK | 1328 | https://github.com/RetroDECK/RetroDECK |
-| iss_pc | 1311 | https://github.com/HayatoG/iss_pc |
+| wasm4 | 1552 | https://github.com/aduros/wasm4 |
+| overdrive | 1481 | https://github.com/MyLuxy/overdrive |
+| RetroDECK | 1329 | https://github.com/RetroDECK/RetroDECK |
+| iss_pc | 1315 | https://github.com/HayatoG/iss_pc |
 | pound | 1239 | https://github.com/pound-emu/pound |
-| retroassembly | 1170 | https://github.com/arianrhodsandlot/retroassembly |
-| pvsneslib | 1140 | https://github.com/alekmaul/pvsneslib |
+| retroassembly | 1169 | https://github.com/arianrhodsandlot/retroassembly |
+| pvsneslib | 1141 | https://github.com/alekmaul/pvsneslib |
 | retroboy | 1035 | https://github.com/smparsons/retroboy |
-| gamebub | 1011 | https://github.com/elipsitz/gamebub |
-| CitraVR | 994 | https://github.com/amwatson/CitraVR |
+| gamebub | 1012 | https://github.com/elipsitz/gamebub |
+| CitraVR | 993 | https://github.com/amwatson/CitraVR |
 | quadplay | 971 | https://github.com/factory797/quadplay |
+| picolove | 896 | https://github.com/picolove/picolove |
 | qengine | 894 | https://github.com/klaussilveira/qengine |
-| picolove | 894 | https://github.com/picolove/picolove |
-| fake-08 | 891 | https://github.com/jtothebell/fake-08 |
-| ManicEMU | 690 | https://github.com/Manic-EMU/ManicEMU |
+| fake-08 | 892 | https://github.com/jtothebell/fake-08 |
+| ManicEMU | 693 | https://github.com/Manic-EMU/ManicEMU |
 | cave-story-md | 675 | https://github.com/andwn/cave-story-md |
 | DreamShell | 569 | https://github.com/DC-SWAT/DreamShell |
 | esplay-retro-emulation | 532 | https://github.com/pebri86/esplay-retro-emulation |
 | spaceShooter | 526 | https://github.com/tasdikrahman/spaceShooter |
 | game-and-watch-retro-go | 493 | https://github.com/kbeckmann/game-and-watch-retro-go |
 | opensurge | 489 | https://github.com/alemart/opensurge |
-| romarr | 478 | https://github.com/BlizzHacker/romarr |
-| PS5X360 | 426 | https://github.com/BrinooTk/PS5X360 |
+| romarr | 481 | https://github.com/BlizzHacker/romarr |
+| PS5X360 | 428 | https://github.com/BrinooTk/PS5X360 |
+| EmuFive | 408 | https://github.com/blue0x1/EmuFive |
 | picotool | 408 | https://github.com/dansanderson/picotool |
-| EmuFive | 407 | https://github.com/blue0x1/EmuFive |
 | Celeste-Classic-GBA | 404 | https://github.com/JeffRuLz/Celeste-Classic-GBA |
 | RetroPlug | 399 | https://github.com/tommitytom/RetroPlug |
 | hUGETracker | 379 | https://github.com/SuperDisk/hUGETracker |
 | 240pTestSuite | 375 | https://github.com/ArtemioUrbina/240pTestSuite |
-| exodium | 366 | https://github.com/tvollstaedt/exodium |
-| NFSU2Recomp | 365 | https://github.com/TalhaMudo/NFSU2Recomp |
+| exodium | 370 | https://github.com/tvollstaedt/exodium |
+| NFSU2Recomp | 369 | https://github.com/TalhaMudo/NFSU2Recomp |
 | scumm-8 | 362 | https://github.com/Liquidream/scumm-8 |
-| goldeneye-pc-port | 349 | https://github.com/jkdansereau/goldeneye-pc-port |
+| goldeneye-pc-port | 350 | https://github.com/jkdansereau/goldeneye-pc-port |
 | OpenROM | 329 | https://github.com/M5Devs/OpenROM |
 | tobutobugirl | 308 | https://github.com/SimonLarsen/tobutobugirl |
 | gba-link-connection | 303 | https://github.com/afska/gba-link-connection |
@@ -67,7 +67,7 @@ Top 50 of 2151 repositories found across all GitHub queries.
 
 ## Stats
 
-NEW=0  BLOCKED=5  SOURCES=12  RAW=9262  KNOWN=71  SEEN=168  GH_QUERIES=90  GH_REQUESTS=150  GH_REPOS=2151
+NEW=0  BLOCKED=5  SOURCES=12  RAW=9410  KNOWN=71  SEEN=168  GH_QUERIES=90  GH_REQUESTS=152  GH_REPOS=2193
 
 ## Blocked / manual check
 
