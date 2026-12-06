@@ -256,6 +256,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 Before a large change, such as a new category, please [open an issue](https://github.com/EnzoVezzaro/awesome-homebrew-games/issues) first.
 
 
+## Sponsor
+
+Sponsoring Awesome Homebrew Games helps verify new entries and keep platform links current. You can support the work through [GitHub Sponsors](https://github.com/sponsors/EnzoVezzaro).
+
+**Company sponsorships:** The [monthly README sponsorship tier](https://github.com/sponsors/EnzoVezzaro) includes space for your company’s name or logo here.
+
 ## License
 
 MIT License - see [LICENSE](LICENSE)
