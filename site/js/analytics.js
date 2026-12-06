@@ -4,6 +4,11 @@
   "use strict";
 
   window.AHG = window.AHG || {};
+  if (location.origin !== "https://enzovezzaro.github.io" ||
+      !location.pathname.startsWith("/awesome-homebrew-games/")) {
+    window.AHG.track = function () {};
+    return;
+  }
 
   // Official PostHog loader stub: queues calls until array.js arrives from the CDN.
   // prettier-ignore
@@ -17,6 +22,16 @@
       capture_pageleave: true,
       autocapture: false,
       disable_session_recording: true,
+      disable_surveys: true,
+      cross_subdomain_cookie: false,
+      before_send: function (event) {
+        if (!event || !event.properties) return event;
+        const properties = { ...event.properties, agentix_project_id: "awesome-homebrew-games", environment: "production" };
+        for (const key of ["$current_url", "$referrer", "$initial_current_url", "$initial_referrer"]) {
+          if (typeof properties[key] === "string") properties[key] = properties[key].split(/[?#]/u)[0];
+        }
+        return { ...event, properties };
+      },
     });
   } catch (e) {
     /* analytics must never break the page */
