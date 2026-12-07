@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-06",
-  "total": 2199,
+  "updated": "2026-12-07",
+  "total": 2202,
   "projects": [
     {
       "name": "pyxel",
       "url": "https://github.com/kitao/pyxel",
-      "stars": 18710,
+      "stars": 18713,
       "description": "A retro game engine for Python"
     },
     {
       "name": "OpenEmu",
       "url": "https://github.com/OpenEmu/OpenEmu",
-      "stars": 17891,
+      "stars": 17890,
       "description": "🕹 Retro video game emulation for macOS"
     },
     {
@@ -23,7 +23,7 @@
     {
       "name": "TIC-80",
       "url": "https://github.com/nesbox/TIC-80",
-      "stars": 6240,
+      "stars": 6241,
       "description": "TIC-80 is a fantasy computer for making, playing and sharing tiny games."
     },
     {
@@ -41,7 +41,7 @@
     {
       "name": "retrom",
       "url": "https://github.com/JMBeresford/retrom",
-      "stars": 2111,
+      "stars": 2110,
       "description": "A centralized game library/collection management service with a focus on emulation"
     },
     {
@@ -53,13 +53,13 @@
     {
       "name": "wasm4",
       "url": "https://github.com/aduros/wasm4",
-      "stars": 1552,
+      "stars": 1553,
       "description": "Build retro games using WebAssembly for a fantasy console."
     },
     {
       "name": "overdrive",
       "url": "https://github.com/MyLuxy/overdrive",
-      "stars": 1492,
+      "stars": 1503,
       "description": "Overdrive, a PS5 homebrew game store with 3,000+ games."
     },
     {
@@ -71,7 +71,7 @@
     {
       "name": "iss_pc",
       "url": "https://github.com/HayatoG/iss_pc",
-      "stars": 1320,
+      "stars": 1325,
       "description": "Native PC port (Linux/Windows) of inFAMOUS Second Son (PS4, CUSA00223) — in development, playable; runs your own game dump; no game or firmware files included. Motion sensor emulation. | Port nativo para PC de inFAMOUS Second Son (em desenvolvimento) — usa o seu próprio dump."
     },
     {
@@ -83,7 +83,7 @@
     {
       "name": "retroassembly",
       "url": "https://github.com/arianrhodsandlot/retroassembly",
-      "stars": 1169,
+      "stars": 1171,
       "description": "The personal retro game collection cabinet in your browser. Join us on Discord https://discord.gg/gwaKRAYG6t"
     },
     {
@@ -101,7 +101,7 @@
     {
       "name": "gamebub",
       "url": "https://github.com/elipsitz/gamebub",
-      "stars": 1012,
+      "stars": 1013,
       "description": "Open-source FPGA retro emulation handheld "
     },
     {
@@ -125,7 +125,7 @@
     {
       "name": "qengine",
       "url": "https://github.com/klaussilveira/qengine",
-      "stars": 894,
+      "stars": 895,
       "description": "Retro game engine for creating games like it's 1997"
     },
     {
@@ -151,6 +151,12 @@
       "url": "https://github.com/DC-SWAT/DreamShell",
       "stars": 569,
       "description": "Operating system for the Sega Dreamcast, NAOMI and NAOMI 2"
+    },
+    {
+      "name": "romarr",
+      "url": "https://github.com/BlizzHacker/romarr",
+      "stars": 552,
+      "description": "Find, verify and organize your game library. Native Windows and Docker, DAT checks, ROM Hub plugins, and optional RomM/Cartridge integration."
     },
     {
       "name": "esplay-retro-emulation",
@@ -185,7 +191,7 @@
     {
       "name": "EmuFive",
       "url": "https://github.com/blue0x1/EmuFive",
-      "stars": 410,
+      "stars": 416,
       "description": "A PS5 emulator for the PS4. Runs on a jailbroken PS4 with Linux, installed through PS4 Multiboot."
     },
     {
@@ -221,7 +227,7 @@
     {
       "name": "NFSU2Recomp",
       "url": "https://github.com/TalhaMudo/NFSU2Recomp",
-      "stars": 372,
+      "stars": 375,
       "description": "Play Need for Speed: Underground 2 natively on Apple Silicon Macs (M1+). Static recompilation of the PC game (x86, Direct3D 9) to ARM64 + Metal: no Wine, CrossOver or emulator; 119 fps vs 10-15 fps under Wine. Bring your own copy; no game code or assets included."
     },
     {
@@ -239,7 +245,7 @@
     {
       "name": "goldeneye-pc-port",
       "url": "https://github.com/jkdansereau/goldeneye-pc-port",
-      "stars": 352,
+      "stars": 353,
       "description": "GoldenEye 007 (N64, 1997) as a native PC game for Windows, Linux, Steam Deck and macOS. Built from the open decompilation, with widescreen, mouse and keyboard or controller, and split-screen. Not an emulator."
     },
     {
@@ -269,7 +275,7 @@
     {
       "name": "nes-py",
       "url": "https://github.com/Kautenja/nes-py",
-      "stars": 288,
+      "stars": 289,
       "description": "Native C++ NES emulator with Python/Gymnasium APIs, vector execution, and cross-platform packaging."
     },
     {
@@ -281,7 +287,7 @@
     {
       "name": "SimpleLauncher",
       "url": "https://github.com/purelogiccode/SimpleLauncher",
-      "stars": 278,
+      "stars": 277,
       "description": "Simple Launcher is an open-source emulator frontend. Designed for both casual gamers and power users, it provides a seamless interface to organize, browse, and launch your retro gaming collection with deep integration for modern emulators and RetroAchievements."
     },
     {
@@ -329,7 +335,7 @@
     {
       "name": "Amiigo",
       "url": "https://github.com/CompSciOrBust/Amiigo",
-      "stars": 237,
+      "stars": 238,
       "description": "NFC emulation UI for the Nintendo Switch"
     },
     {
@@ -361,6 +367,12 @@
       "url": "https://github.com/folium-app-backup/Folium-Backup",
       "stars": 205,
       "description": "Folium is a beautifully designed, high performing multi-system emulation app bringing retro gaming to Apple devices"
+    },
+    {
+      "name": "Omnidroid",
+      "url": "https://github.com/Ahmed-Abousaif/Omnidroid",
+      "stars": 203,
+      "description": "All in one emulator on Android!"
     },
     {
       "name": "PinBox",
@@ -395,7 +407,7 @@
     {
       "name": "SSPI",
       "url": "https://github.com/Xyhlo/SSPI",
-      "stars": 185,
+      "stars": 186,
       "description": "Super Simple Package Installer: PS4 homebrew for package search, resumable downloads, archive extraction and installation, with Real-Debrid and TorBox support. Beta source release."
     },
     {
@@ -413,7 +425,7 @@
     {
       "name": "berrry-wine",
       "url": "https://github.com/vgrichina/berrry-wine",
-      "stars": 170,
+      "stars": 171,
       "description": "Run real Windows 98 apps and games in your browser. An x86 emulator and Win32 layer written directly in WebAssembly Text, no OS image, no source ports."
     },
     {
@@ -441,12 +453,6 @@
       "description": "A list of general purpose tricks and techniques for saving tokens in PICO-8."
     },
     {
-      "name": "Omnidroid",
-      "url": "https://github.com/Ahmed-Abousaif/Omnidroid",
-      "stars": 158,
-      "description": "All in one emulator on Android!"
-    },
-    {
       "name": "pico8-api",
       "url": "https://github.com/wh0am1-dev/pico8-api",
       "stars": 156,
@@ -457,6 +463,12 @@
       "url": "https://github.com/geaz/simplyRetro-Z5",
       "stars": 153,
       "description": "A 3D printed, five inch retro gaming handheld."
+    },
+    {
+      "name": "ProsperoEden-Encore",
+      "url": "https://github.com/niakw/ProsperoEden-Encore",
+      "stars": 153,
+      "description": "ProsperoEden Encore experimental Switch 1 + 2 (NS1/NS2) emulator PS5 FW 13.60 Audited Eden Vulkan/OpenGL, per-core JIT, FSR, DualSense TV-first UI, 31 languages, multiplayer lobby, per-game profiles, hardened releases NSP/XCI/NSZ/XCZ/ExeFS/NRO/NSO/NCA/NAX/KIP/NUP/NX/DNSP/DXCI/NCZ LZ4/ZBIC/Zstd/BLZ https://github.com/niakw/ProsperoEden-Encore#encore"
     },
     {
       "name": "Brick-Game-9999-in-1",
@@ -475,12 +487,6 @@
       "url": "https://github.com/mattiasgustavsson/pixie",
       "stars": 150,
       "description": "2D game engine for retro games, built entirely from single-file header libraries."
-    },
-    {
-      "name": "ProsperoEden-Encore",
-      "url": "https://github.com/niakw/ProsperoEden-Encore",
-      "stars": 149,
-      "description": "ProsperoEden Encore experimental Switch 1 + 2 (NS1/NS2) emulator PS5 FW 13.60 Audited Eden Vulkan/OpenGL, per-core JIT, FSR, DualSense TV-first UI, 31 languages, multiplayer lobby, per-game profiles, hardened releases NSP/XCI/NSZ/XCZ/ExeFS/NRO/NSO/NCA/NAX/KIP/NUP/NX/DNSP/DXCI/NCZ LZ4/ZBIC/Zstd/BLZ https://github.com/niakw/ProsperoEden-Encore#encore"
     },
     {
       "name": "yocto-8",
@@ -507,6 +513,12 @@
       "description": "Eagle library, schematic, and board files for a Homebrew Gameboy Cartridge PCB."
     },
     {
+      "name": "RommPS",
+      "url": "https://github.com/s0liton/RommPS",
+      "stars": 138,
+      "description": "A RomM server client for jailbroken PS5s. Download games from your server, full bi-directional save sync support, and extensible emulator profiles to quickly support new emulators as they release on the console."
+    },
+    {
       "name": "legend-of-elya-n64",
       "url": "https://github.com/Scottcjn/legend-of-elya-n64",
       "stars": 138,
@@ -525,15 +537,15 @@
       "description": "A Nintendo DS emulator for PlayStation Portable."
     },
     {
-      "name": "RommPS",
-      "url": "https://github.com/s0liton/RommPS",
+      "name": "tinyhat",
+      "url": "https://github.com/xyproto/tinyhat",
       "stars": 132,
-      "description": "A RomM server client for jailbroken PS5s. Download games from your server, full bi-directional save sync support, and extensible emulator profiles to quickly support new emulators as they release on the console."
+      "description": "Linux distro based on Arch Linux for retro gamedev, for playing DOS and SNES games, for demoscene dev, for old x86 PCs with less than 1G RAM. Fits on a 1G memory stick. Uses less than 100M RAM after boot. Also has the goal of lowering the threshold for getting into graphics and game programming in C, Assembly and Lua."
     },
     {
       "name": "null-store-ps4",
       "url": "https://github.com/lastrowcritic/null-store-ps4",
-      "stars": 128,
+      "stars": 131,
       "description": "PS4 homebrew game catalogue and BitTorrent download manager for HEN-enabled consoles, with optional background downloads and in-app PKG installation."
     },
     {
@@ -549,15 +561,9 @@
       "description": "A collection of fonts I've modified for PICO-8 programming."
     },
     {
-      "name": "tinyhat",
-      "url": "https://github.com/xyproto/tinyhat",
-      "stars": 125,
-      "description": "Linux distro based on archlinux32 and Arch Linux for retro gamedev, for playing DOS and SNES games, for demoscene dev, for old x86 PCs with less than 1G RAM. Fits on a 1G memory stick. Uses less than 100M RAM after boot. Also has the goal of lowering the threshold for getting into graphics and game programming in C, Assembly and Lua."
-    },
-    {
       "name": "SwanStationPS5",
       "url": "https://github.com/darkxex/SwanStationPS5",
-      "stars": 123,
+      "stars": 124,
       "description": "SwanStationPS5: a PlayStation 1 emulator running natively on jailbroken PS5, based on SwanStation.  https://discord.gg/Drx8tsqq3B"
     },
     {
@@ -603,16 +609,16 @@
       "description": "Let's have some retro gaming fun with AI! Join the discord: https://discord.gg/5xXzkMu8Zk"
     },
     {
+      "name": "sh23ds",
+      "url": "https://github.com/ankushKun/sh23ds",
+      "stars": 112,
+      "description": "Silent Hill 2 for Nintendo 3DS: a native homebrew port of the PC Director's Cut for the New 3DS and original 3DS, with the Enhanced Edition's fixes. Runs on your own copy of the game."
+    },
+    {
       "name": "P8Coder",
       "url": "https://github.com/movAX13h/P8Coder",
       "stars": 111,
       "description": "A programming tool that replaces the lua code in pico-8 cartridges (p8) with the code you write in P8Coder."
-    },
-    {
-      "name": "sh23ds",
-      "url": "https://github.com/ankushKun/sh23ds",
-      "stars": 108,
-      "description": "Silent Hill 2 for Nintendo 3DS: a native homebrew port of the PC Director's Cut for the New 3DS and original 3DS, with the Enhanced Edition's fixes. Runs on your own copy of the game."
     },
     {
       "name": "tobutobugirl-dx",
@@ -627,16 +633,16 @@
       "description": "레트로 게임 한글 패치 제작 전 파이프라인 에이전트 스킬 · Agent skill for end-to-end Korean (Hangul) fan-translation patches for retro games"
     },
     {
+      "name": "PSXS5",
+      "url": "https://github.com/SynoPiia/PSXS5",
+      "stars": 104,
+      "description": "PSXS5 (PlayStation X Super 5): a PlayStation 1 emulator running natively on jailbroken PS5, based on PCSX-ReARMed. Cover-flow shelf, xBR upscaling, RetroAchievements, cheats."
+    },
+    {
       "name": "gbb",
       "url": "https://github.com/paladin-t/gbb",
       "stars": 103,
       "description": "A retro Fantasy Console that generates ROMs compatible with the popular handheld game console."
-    },
-    {
-      "name": "PSXS5",
-      "url": "https://github.com/SynoPiia/PSXS5",
-      "stars": 103,
-      "description": "PSXS5 (PlayStation X Super 5): a PlayStation 1 emulator running natively on jailbroken PS5, based on PCSX-ReARMed. Cover-flow shelf, xBR upscaling, RetroAchievements, cheats."
     },
     {
       "name": "gba_explorer",
@@ -735,6 +741,12 @@
       "description": "RP2040 N64 cartridge"
     },
     {
+      "name": "Rosetta-Magazine-Researcher",
+      "url": "https://github.com/duhubz/Rosetta-Magazine-Researcher",
+      "stars": 88,
+      "description": "Python based application for viewing/searching retro gaming magazines alongside transcriptions/translations in multiple languages."
+    },
+    {
       "name": "pecs",
       "url": "https://github.com/jesstelford/pecs",
       "stars": 88,
@@ -747,15 +759,9 @@
       "description": "An easy-to-use, fast, tracker-based, public domain sound driver for Game Boy homebrew"
     },
     {
-      "name": "Rosetta-Magazine-Researcher",
-      "url": "https://github.com/duhubz/Rosetta-Magazine-Researcher",
-      "stars": 87,
-      "description": "Python based application for viewing/searching retro gaming magazines alongside transcriptions/translations in multiple languages."
-    },
-    {
       "name": "terminal_gameboy",
       "url": "https://github.com/dquigles/terminal_gameboy",
-      "stars": 83,
+      "stars": 84,
       "description": "A terminal-based Game Boy and Game Boy Color emulator with ASCII and block rendering modes"
     },
     {
@@ -773,7 +779,7 @@
     {
       "name": "gameflow-deck",
       "url": "https://github.com/simeonradivoev/gameflow-deck",
-      "stars": 82,
+      "stars": 81,
       "description": "A Cross-Platform Retro gaming frontend designed for handheld and controllers. Focused on building a simple user experience and intuitive UI."
     },
     {
@@ -873,6 +879,12 @@
       "description": "A homebrew rom made to test various features of the N64 controller on a N64 console. :video_game:"
     },
     {
+      "name": "nullDC4Wii",
+      "url": "https://github.com/BenoitAdam/nullDC4Wii",
+      "stars": 70,
+      "description": "Dreamcast Emulator for Wii"
+    },
+    {
       "name": "midi2pico",
       "url": "https://github.com/BlueAmulet/midi2pico",
       "stars": 70,
@@ -891,10 +903,10 @@
       "description": "A Javascript to PICO-8 Lua transpiler"
     },
     {
-      "name": "nullDC4Wii",
-      "url": "https://github.com/BenoitAdam/nullDC4Wii",
+      "name": "spirited-drive",
+      "url": "https://github.com/BytesNRust/spirited-drive",
       "stars": 69,
-      "description": "Dreamcast Emulator for Wii"
+      "description": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD."
     },
     {
       "name": "Google-Dino-GBA",
@@ -907,12 +919,6 @@
       "url": "https://github.com/andmatand/midi-to-pico8",
       "stars": 67,
       "description": ""
-    },
-    {
-      "name": "spirited-drive",
-      "url": "https://github.com/BytesNRust/spirited-drive",
-      "stars": 67,
-      "description": "The Need for Speed SE (1996) on a new open-source engine, written from scratch in C: not an emulator, not a recompiled executable. Race it as it shipped, or with night, weather, new layouts and mods. macOS, Windows, Linux. Bring your own CD."
     },
     {
       "name": "gba-as-controller",
@@ -941,7 +947,7 @@
     {
       "name": "bayo3-recomp",
       "url": "https://github.com/aoxzh/bayo3-recomp",
-      "stars": 64,
+      "stars": 65,
       "description": "Bayonetta 3 PC, Steam Deck and Android native port: static ARM-to-C++ recompiler, Horizon/NVN runtime and Vulkan backend. No emulator; bring your own 1.2.0 game files."
     },
     {
@@ -963,6 +969,12 @@
       "description": "Make creative retro game sprites on the Commodore 64 with generative AI."
     },
     {
+      "name": "n-launcher",
+      "url": "https://github.com/davidkalil10/n-launcher",
+      "stars": 62,
+      "description": "Switch 1 & 2 Homebrew game launcher for Switch 2"
+    },
+    {
       "name": "quake2-ps2",
       "url": "https://github.com/glampert/quake2-ps2",
       "stars": 62,
@@ -981,6 +993,12 @@
       "description": "ESPboy GameBoy emulator. Try Nintendo retro games! "
     },
     {
+      "name": "waterbear",
+      "url": "https://github.com/wtetzner/waterbear",
+      "stars": 60,
+      "description": "Assembler/Disassembler for the Dreamcast VMU"
+    },
+    {
       "name": "PICO-EC",
       "url": "https://github.com/JoebRogers/PICO-EC",
       "stars": 59,
@@ -991,12 +1009,6 @@
       "url": "https://github.com/kreiach/8Blit",
       "stars": 59,
       "description": "Episode source code for the 8-bit Atari 2600 / VCS / Video Computer System, one of the pioneering home gaming consoles."
-    },
-    {
-      "name": "waterbear",
-      "url": "https://github.com/wtetzner/waterbear",
-      "stars": 59,
-      "description": "Assembler/Disassembler for the Dreamcast VMU"
     },
     {
       "name": "R-Shop",
@@ -1047,12 +1059,6 @@
       "description": "Pilotwings 64 as a native PC game for Windows and Linux: widescreen, 144+ FPS, gamepads, multiplayer! Bring your own ROM, no emulator."
     },
     {
-      "name": "n-launcher",
-      "url": "https://github.com/davidkalil10/n-launcher",
-      "stars": 52,
-      "description": "Switch 1 & 2 Homebrew game launcher for Switch 2"
-    },
-    {
       "name": "lazyboy",
       "url": "https://github.com/ix/lazyboy",
       "stars": 51,
@@ -1099,12 +1105,6 @@
       "url": "https://github.com/PlatinumSrc/PlatinumSrc",
       "stars": 49,
       "description": "A WIP 3D retro game engine inspired by GoldSrc and Quake"
-    },
-    {
-      "name": "romarr",
-      "url": "https://github.com/BlizzHacker/romarr",
-      "stars": 48,
-      "description": "Find, verify and organize your game library. Native Windows and Docker, DAT checks, ROM Hub plugins, and optional RomM/Cartridge integration."
     },
     {
       "name": "pyxel-snippets",
@@ -1209,6 +1209,12 @@
       "description": "Homebrew Game Boy Advance games collection "
     },
     {
+      "name": "Our64",
+      "url": "https://github.com/Ch0nbo/Our64",
+      "stars": 41,
+      "description": "A Nintendo 64 emulator for the Wii U, running natively under Aroma"
+    },
+    {
       "name": "retrogamedev",
       "url": "https://github.com/pdpdds/retrogamedev",
       "stars": 41,
@@ -1227,12 +1233,6 @@
       "description": "Various algorithms and other assorted pastries for the snes, mostly coprocessor stuff (SuperFX, DSP-1, SA-1 etc.)"
     },
     {
-      "name": "Our64",
-      "url": "https://github.com/Ch0nbo/Our64",
-      "stars": 40,
-      "description": "A Nintendo 64 emulator for the Wii U, running natively under Aroma"
-    },
-    {
       "name": "ggsound",
       "url": "https://github.com/gradualgames/ggsound",
       "stars": 40,
@@ -1243,6 +1243,12 @@
       "url": "https://github.com/REG-Linux/REG-Linux",
       "stars": 40,
       "description": "Retro Emulation Gaming Linux immutable OS"
+    },
+    {
+      "name": "RommDeck",
+      "url": "https://github.com/s0liton/RommDeck",
+      "stars": 40,
+      "description": "A RomM server client for the Steam Deck. Download games from your server, full bi-directional save sync support, and extensible emulator profiles to easily configure your Deck, all through a beautiful UI."
     },
     {
       "name": "peekpoke",
@@ -1273,12 +1279,6 @@
       "url": "https://github.com/rasky/mvs64",
       "stars": 38,
       "description": "A NeoGeo emulator for Nintendo64"
-    },
-    {
-      "name": "RommDeck",
-      "url": "https://github.com/s0liton/RommDeck",
-      "stars": 38,
-      "description": "A RomM server client for the Steam Deck. Download games from your server, full bi-directional save sync support, and extensible emulator profiles to easily configure your Deck, all through a beautiful UI."
     },
     {
       "name": "Minicraft3DS",
@@ -1329,6 +1329,12 @@
       "description": "Converts/translates PICO-8 style Lua syntax to standard clean Lua syntax"
     },
     {
+      "name": "pkHouse",
+      "url": "https://github.com/Insektaure/pkHouse",
+      "stars": 36,
+      "description": "Nintendo Switch homebrew for local bank system & GTS for Pokemon Games (Let's Go Pikachu, Eevee, Sword, Shield, Brilliant Diamond, Shining Pearl, Legends Arceus, Scarlet, Violet + all DLCs, Legends Z-A + DLC, FireRed, LeafGreen)"
+    },
+    {
       "name": "pico8-emmylua-definitions",
       "url": "https://github.com/peabnuts123/pico8-emmylua-definitions",
       "stars": 36,
@@ -1359,10 +1365,10 @@
       "description": "Neo Geo Pocket / Color emulator with a full debugger and fan-translation & ROM hacking tools (.tbl tables, relative search, pointer finder, ROM diff). Save states, rewind, Windows/Linux/macOS builds."
     },
     {
-      "name": "pkHouse",
-      "url": "https://github.com/Insektaure/pkHouse",
+      "name": "minui-pico-8-pak",
+      "url": "https://github.com/josegonzalez/minui-pico-8-pak",
       "stars": 35,
-      "description": "Nintendo Switch homebrew for local bank system & GTS for Pokemon Games (Let's Go Pikachu, Eevee, Sword, Shield, Brilliant Diamond, Shining Pearl, Legends Arceus, Scarlet, Violet + all DLCs, Legends Z-A + DLC, FireRed, LeafGreen)"
+      "description": "A pak wrapping PICO-8, a fantasy video game console"
     },
     {
       "name": "GameArcade",
@@ -1383,10 +1389,10 @@
       "description": "PSX3D is now BreadBox: https://github.com/BreadChaser/BreadBox (PlayStation emulator for Nintendo 3DS, no longer updated)"
     },
     {
-      "name": "minui-pico-8-pak",
-      "url": "https://github.com/josegonzalez/minui-pico-8-pak",
+      "name": "ps4-switch-emu",
+      "url": "https://github.com/ps4-switch-emu/ps4-switch-emu",
       "stars": 34,
-      "description": "A pak wrapping PICO-8, a fantasy video game console"
+      "description": "Nintendo Switch emulator for jailbroken PS4 consoles, based on Eden. Experimental."
     },
     {
       "name": "rustchain-arcade",
@@ -1441,12 +1447,6 @@
       "url": "https://github.com/natureglass/real8-explorer",
       "stars": 33,
       "description": "A PICO-8 Explorer & Emulator for multiple platforms for real hardware"
-    },
-    {
-      "name": "ps4-switch-emu",
-      "url": "https://github.com/ps4-switch-emu/ps4-switch-emu",
-      "stars": 33,
-      "description": "Nintendo Switch emulator for jailbroken PS4 consoles, based on Eden. Experimental."
     },
     {
       "name": "nsdlib",
@@ -1521,12 +1521,6 @@
       "description": "Project for running retro games directly from public online sources on Linux and Windows machines"
     },
     {
-      "name": "VeyAmux",
-      "url": "https://github.com/8BiTw0LF/VeyAmux",
-      "stars": 30,
-      "description": "Linux capture-card viewer, Remote Play (Consoles, PC & Cloud), Jellyfin/Plex/streaming services (Netflix etc.) player and retro game frontend in one AppImage, with FSR 4 upscaling, denoising and Lossless Scaling / VeyAmux own frame generation."
-    },
-    {
       "name": "MagenBoot",
       "url": "https://github.com/alloncm/MagenBoot",
       "stars": 30,
@@ -1551,6 +1545,12 @@
       "description": "Hacking WiFi Networks with the Anbernic RG353 line of hardware and other Retro Gaming Handhelds"
     },
     {
+      "name": "VeyAmux",
+      "url": "https://github.com/8BiTw0LF/VeyAmux",
+      "stars": 29,
+      "description": "Linux capture-card viewer, Remote Play (Consoles, PC & Cloud), Jellyfin/Plex/streaming services (Netflix etc.) player and retro game frontend in one AppImage, with FSR 4 upscaling, denoising and Lossless Scaling / VeyAmux own frame generation."
+    },
+    {
       "name": "feup-8",
       "url": "https://github.com/afonsojramos/feup-8",
       "stars": 29,
@@ -1561,6 +1561,12 @@
       "url": "https://github.com/anthonycaccese/pico8-desktop-console",
       "stars": 29,
       "description": "Instructions to build a dedicated Pico-8 console using a RaspberryPi"
+    },
+    {
+      "name": "vitadhoc",
+      "url": "https://github.com/CBOC-Vita-Lab/vitadhoc",
+      "stars": 29,
+      "description": "Native PS Vita emulator & library for 11 retro consoles (GBA, GB/GBC, NES, WonderSwan, SNES, Genesis, Sega CD, SMS, Game Gear, SG-1000) with 60 fps 16:9 Wide View and room-code online multiplayer."
     },
     {
       "name": "ESPboy_CHIP8",
@@ -1575,6 +1581,12 @@
       "description": "Nintendo 3DS dual-screen port of Star Fox / Starwing (SNES), based on Starfox Enhanced."
     },
     {
+      "name": "opensnes",
+      "url": "https://github.com/k0b3n4irb/opensnes",
+      "stars": 29,
+      "description": "Open source SDK for SNES game development - spiritual successor to PVSnesLib"
+    },
+    {
       "name": "ERaZor",
       "url": "https://github.com/Selbi182/ERaZor",
       "stars": 29,
@@ -1587,22 +1599,16 @@
       "description": "Single-game openFPGA core for Paprium (WaterMelon) on the Analogue Pocket. Supply your own cartridge dump; music streams from your own copy of the soundtrack."
     },
     {
-      "name": "vitadhoc",
-      "url": "https://github.com/CBOC-Vita-Lab/vitadhoc",
+      "name": "portable-retro-games",
+      "url": "https://github.com/aciderix/portable-retro-games",
       "stars": 28,
-      "description": "Native PS Vita emulator & library for 11 retro consoles (GBA, GB/GBC, NES, WonderSwan, SNES, Genesis, Sega CD, SMS, Game Gear, SG-1000) with 60 fps 16:9 Wide View and room-code online multiplayer."
+      "description": "Play retro games instantly — each game is a single standalone HTML file, no install, no server, works offline in any browser forever"
     },
     {
       "name": "DRAK-0",
       "url": "https://github.com/drako0812/DRAK-0",
       "stars": 28,
       "description": "A fantasy console written in C++ using SFML and using ChaiScript and LuaJIT for scripting."
-    },
-    {
-      "name": "opensnes",
-      "url": "https://github.com/k0b3n4irb/opensnes",
-      "stars": 28,
-      "description": "Open source SDK for SNES game development - spiritual successor to PVSnesLib"
     },
     {
       "name": "mbh-firstnes",
@@ -1677,12 +1683,6 @@
       "description": "NES game browser and player for Android TV, built for low-end TVs. A module card for the tv-vibehack launcher."
     },
     {
-      "name": "portable-retro-games",
-      "url": "https://github.com/aciderix/portable-retro-games",
-      "stars": 26,
-      "description": "Play retro games instantly — each game is a single standalone HTML file, no install, no server, works offline in any browser forever"
-    },
-    {
       "name": "pico8lisp",
       "url": "https://github.com/andrewguy9/pico8lisp",
       "stars": 26,
@@ -1707,16 +1707,16 @@
       "description": "Anteform is a retro weird detective game written using the Minima Engine for PICO-8."
     },
     {
+      "name": "PSP2DC",
+      "url": "https://github.com/pleft/PSP2DC",
+      "stars": 26,
+      "description": "A PSP-1000/2000/3000/Go as a Dreamcast controller, VMU, memory card and keyboard, through a small USB adapter"
+    },
+    {
       "name": "RetroX",
       "url": "https://github.com/polius/RetroX",
       "stars": 26,
       "description": "Self-hosted retro gaming, right in your browser."
-    },
-    {
-      "name": "nsmbw-switch",
-      "url": "https://github.com/schuler-ph/nsmbw-switch",
-      "stars": 26,
-      "description": "New Super Mario Bros. Wii (NSMBW) as a native Nintendo Switch homebrew (.nro): static recompilation, no emulator, up to 4-player local multiplayer with Joy-Cons, ~60 fps docked with sys-clk. Build it from your own disc. Fork of WitherBlitz's NSMB Wii recompilation."
     },
     {
       "name": "vicera",
@@ -1729,6 +1729,12 @@
       "url": "https://github.com/Yannis100/vita-port-skill",
       "stars": 26,
       "description": "Agent skill for porting games and engines to the PS Vita (VPK homebrew): VitaSDK, vitaGL, Android .so loader, static recomp, API emulation"
+    },
+    {
+      "name": "WiiUStation",
+      "url": "https://github.com/cassiojsl/WiiUStation",
+      "stars": 25,
+      "description": "PlayStation 1 emulator for the Wii U"
     },
     {
       "name": "phpboy",
@@ -1755,16 +1761,16 @@
       "description": "Simple re-writable Flash Cart for Sega MegaDrive/Genesis maximum classic volume for use with FlashKit programmer"
     },
     {
-      "name": "PSP2DC",
-      "url": "https://github.com/pleft/PSP2DC",
-      "stars": 25,
-      "description": "A PSP-1000/2000/3000/Go as a Dreamcast controller, VMU, memory card and keyboard, through a small USB adapter"
-    },
-    {
       "name": "atari2600-games",
       "url": "https://github.com/retrobrews/atari2600-games",
       "stars": 25,
       "description": "Homebrew Atari 2600 games collection "
+    },
+    {
+      "name": "nsmbw-switch",
+      "url": "https://github.com/schuler-ph/nsmbw-switch",
+      "stars": 25,
+      "description": "New Super Mario Bros. Wii (NSMBW) as a native Nintendo Switch homebrew (.nro): static recompilation, no emulator, up to 4-player local multiplayer with Joy-Cons, ~60 fps docked with sys-clk. Build it from your own disc. Fork of WitherBlitz's NSMB Wii recompilation."
     },
     {
       "name": "shuriken16",
@@ -1795,12 +1801,6 @@
       "url": "https://github.com/bbbbbr/gb-torch-effect",
       "stars": 24,
       "description": "A small Game Boy demo of a dungeon torch effect"
-    },
-    {
-      "name": "WiiUStation",
-      "url": "https://github.com/cassiojsl/WiiUStation",
-      "stars": 24,
-      "description": "PlayStation 1 emulator for the Wii U"
     },
     {
       "name": "strikers-charged-vita",
@@ -1837,6 +1837,12 @@
       "url": "https://github.com/ThroatyMumbo/GBCYouTube",
       "stars": 24,
       "description": "Homebrew unofficial YouTube app for the Game Boy Color"
+    },
+    {
+      "name": "dusklight-ps4",
+      "url": "https://github.com/BgbrhrWatchinOVO/dusklight-ps4",
+      "stars": 23,
+      "description": "Native PS4 port of Dusklight (decomp PC port) – no emulator. Runs on GoldHEN at up to 60 FPS with PlayStation buttons, Wii U style HUD and optional HD textures. No game data or keys included: bring your own GameCube/Wii disc dump; the Setup Studio builds the PS4 package on your PC."
     },
     {
       "name": "rust-for-dreamcast",
@@ -1879,12 +1885,6 @@
       "url": "https://github.com/aquova/pico8",
       "stars": 22,
       "description": "My Pico-8 creations"
-    },
-    {
-      "name": "dusklight-ps4",
-      "url": "https://github.com/BgbrhrWatchinOVO/dusklight-ps4",
-      "stars": 22,
-      "description": "Native PS4 port of Dusklight (decomp PC port) – no emulator. Runs on GoldHEN at up to 60 FPS with PlayStation buttons, Wii U style HUD and optional HD textures. No game data or keys included: bring your own GameCube/Wii disc dump; the Setup Studio builds the PS4 package on your PC."
     },
     {
       "name": "tic-bundle",
@@ -2103,6 +2103,12 @@
       "description": "One-tap emulation setup for Android handhelds — installs emulators, stages GPU drivers, and scaffolds your Emulation folder in one guided flow."
     },
     {
+      "name": "translate-retro-game",
+      "url": "https://github.com/mtlgames/translate-retro-game",
+      "stars": 19,
+      "description": "Agent skill + tested tools for fan-translating Japanese retro games (SNES, GBA, NDS, PS1, PSP) into English: recon, text extract/insert, VWF, graphics text, parallel translator agents, headless emulator QA, BPS/xdelta releases."
+    },
+    {
       "name": "game_box",
       "url": "https://github.com/QQxiaoming/game_box",
       "stars": 19,
@@ -2151,6 +2157,12 @@
       "description": "Experimental ROM-to-C static recompilation for GBA, N64, PS1 and SNES. Includes a homebrew demo, native execution tests and an interactive CFG explorer."
     },
     {
+      "name": "PS5_DevLoop",
+      "url": "https://github.com/griches/PS5_DevLoop",
+      "stars": 18,
+      "description": "Let an AI agent drive a jailbroken PS5 by itself: a virtual DualSense and fast screen capture that close the loop for unattended homebrew port development."
+    },
+    {
       "name": "PS5_Dusklight",
       "url": "https://github.com/griches/PS5_Dusklight",
       "stars": 18,
@@ -2163,6 +2175,12 @@
       "description": "Multi-system emulator — 16 consoles (GBA, SNES, NES, N64, PS1, Genesis, …) emulated in Rust, with a WebAssembly web app, native macOS (SwiftUI) & Windows (WPF) apps, and a RetroArch core."
     },
     {
+      "name": "serpent",
+      "url": "https://github.com/jahan-addison/serpent",
+      "stars": 18,
+      "description": "Snake 🐍 on the Dreamcast Memory Card (VMS) peripheral device"
+    },
+    {
       "name": "lhx-attack-chopper-gpu",
       "url": "https://github.com/kznsq/lhx-attack-chopper-gpu",
       "stars": 18,
@@ -2173,12 +2191,6 @@
       "url": "https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-recomp",
       "stars": 18,
       "description": "Native Windows x64 & Linux (AppImage/Proton) port of Bakugan: Battle Brawlers (PS3, BLES00758 PAL + BLUS30356 NTSC-U) built by static PPU+SPU recompilation — no emulator. Fully playable campaign, local multiplayer, FSR 3.1, SMAA, optional HD texture pack, keyboard/mouse, Sixaxis and per-device controller profiles."
-    },
-    {
-      "name": "translate-retro-game",
-      "url": "https://github.com/mtlgames/translate-retro-game",
-      "stars": 18,
-      "description": "Agent skill + tested tools for fan-translating Japanese retro games (SNES, GBA, NDS, PS1, PSP) into English: recon, text extract/insert, VWF, graphics text, parallel translator agents, headless emulator QA, BPS/xdelta releases."
     },
     {
       "name": "in-the-line-of-fire",
@@ -2241,22 +2253,16 @@
       "description": "PICO8 Extractor is a user-friendly tool designed to convert PICO-8 JavaScript cart exports into binary .p8.rom files that can be directly loaded in the PICO-8 fantasy console."
     },
     {
-      "name": "PS5_DevLoop",
-      "url": "https://github.com/griches/PS5_DevLoop",
+      "name": "game-stick-alpine",
+      "url": "https://github.com/ginesjunior11/game-stick-alpine",
       "stars": 17,
-      "description": "Let an AI agent drive a jailbroken PS5 by itself: a virtual DualSense and fast screen capture that close the loop for unattended homebrew port development."
+      "description": "Got a retro game stick? Don't throw it away: a step-by-step AI-prompt guide to turn it into a tiny Alpine Linux home server and TV panel (dashboard, family calendar, alerts, photo frame, Tailscale, Home Assistant)."
     },
     {
       "name": "MinimaLauncher",
       "url": "https://github.com/iGlitch/MinimaLauncher",
       "stars": 17,
       "description": "A region free, UI-less, disc booter homebrew for Wii/vWii with cheat code support!"
-    },
-    {
-      "name": "serpent",
-      "url": "https://github.com/jahan-addison/serpent",
-      "stars": 17,
-      "description": "Snake 🐍 on the Dreamcast Memory Card (VMS) peripheral device"
     },
     {
       "name": "pico8-google-analytics",
@@ -2427,6 +2433,12 @@
       "description": "PixelPix is a retro style camera app for Nintendo 3DS that turns your photos into monochrome pixel pics inspired by the original Game Boy Camera. I was a bit tired of carrying a GB to take retro pics and so this seemed like a decent compromise."
     },
     {
+      "name": "EXplorer",
+      "url": "https://github.com/brain-hackers/EXplorer",
+      "stars": 15,
+      "description": "CASIO EX-word electronic dictionary file manager homebrew for DATAPLUS 5/6/7. Browse internal storage, create/delete files. Based on exword-template."
+    },
+    {
       "name": "need-for-speed-underground-browser",
       "url": "https://github.com/Caliko06/need-for-speed-underground-browser",
       "stars": 15,
@@ -2445,22 +2457,10 @@
       "description": "An OG gbdev game jam! Create original games, demos or homebrews for the original Game Boy (Color) and compete for glory (and a lot of prizes)!"
     },
     {
-      "name": "game-stick-alpine",
-      "url": "https://github.com/ginesjunior11/game-stick-alpine",
-      "stars": 15,
-      "description": "Got a retro game stick? Don't throw it away: a step-by-step AI-prompt guide to turn it into a tiny Alpine Linux home server and TV panel (dashboard, family calendar, alerts, photo frame, Tailscale, Home Assistant)."
-    },
-    {
       "name": "megademo",
       "url": "https://github.com/greg76/megademo",
       "stars": 15,
       "description": "collection of old school demoscene effects implemented for a fantasy console in python"
-    },
-    {
-      "name": "PS5_Sunshine",
-      "url": "https://github.com/griches/PS5_Sunshine",
-      "stars": 15,
-      "description": "Super Mario Sunshine on the PS5: a homebrew port of chasem-dev's sms-pc-port, as a builder kit (4K, 60 fps, your own disc image)"
     },
     {
       "name": "J2MEX",
@@ -2497,6 +2497,12 @@
       "url": "https://github.com/MaxwellDexter/pico-ps",
       "stars": 15,
       "description": "A particle system for PICO-8, currently in Alpha"
+    },
+    {
+      "name": "genplusgxPS5",
+      "url": "https://github.com/MisterTemaki/genplusgxPS5",
+      "stars": 15,
+      "description": "Genesis Plus GX for PS5: Mega Drive/Genesis, Sega CD, Master System, Game Gear and SG-1000 emulator with RetroAchievements, netplay, CRT shaders (GPU) and a 3D game shelf"
     },
     {
       "name": "picoverse",
@@ -2553,12 +2559,6 @@
       "description": "Converts PICO-8 extended Lua syntax to standard Lua syntax"
     },
     {
-      "name": "EXplorer",
-      "url": "https://github.com/brain-hackers/EXplorer",
-      "stars": 14,
-      "description": "CASIO EX-word electronic dictionary file manager homebrew for DATAPLUS 5/6/7. Browse internal storage, create/delete files. Based on exword-template."
-    },
-    {
       "name": "neogeo-rom-extractor",
       "url": "https://github.com/DrRetroMod/neogeo-rom-extractor",
       "stars": 14,
@@ -2575,6 +2575,12 @@
       "url": "https://github.com/gly-engine/core-native-gba",
       "stars": 14,
       "description": "create your own game-engine with just lua for game boy advance"
+    },
+    {
+      "name": "PS5_Sunshine",
+      "url": "https://github.com/griches/PS5_Sunshine",
+      "stars": 14,
+      "description": "Super Mario Sunshine on the PS5: a homebrew port of chasem-dev's sms-pc-port, as a builder kit (4K, 60 fps, your own disc image)"
     },
     {
       "name": "lazerpong",
@@ -2703,16 +2709,16 @@
       "description": "This is the code for a series of videos called Retro Level Programming, where I teach programming using retro gaming consoles."
     },
     {
-      "name": "tomville",
-      "url": "https://github.com/DuongAnh1201/tomville",
-      "stars": 13,
-      "description": "Retro game view of a Claude + Codex agent team running in herdr"
-    },
-    {
       "name": "filthy-kitchen",
       "url": "https://github.com/dustmop/filthy-kitchen",
       "stars": 13,
       "description": "An NES homebrew game written in 6502 assembly. For the nesdev compo 2016."
+    },
+    {
+      "name": "rico16",
+      "url": "https://github.com/FinochioM/rico16",
+      "stars": 13,
+      "description": "A spiritual successor to PICO-8"
     },
     {
       "name": "co-op-retro-games",
@@ -2913,6 +2919,12 @@
       "description": "Duck Hunt - a retro game in html5 canvas"
     },
     {
+      "name": "The-Legend-of-Zelda-Link-s-Awakening-DX-HD-Alek-s-Ultimate-NX-Edition",
+      "url": "https://github.com/Alexgg1014/The-Legend-of-Zelda-Link-s-Awakening-DX-HD-Alek-s-Ultimate-NX-Edition",
+      "stars": 11,
+      "description": "Nintendo Switch homebrew port of Link's Awakening DX HD (bighead's ladxhd_updated v2.0.8) — 60 fps in handheld, Flip Grip portrait mode with a touch companion panel (map, dungeon, quest guide, items), in-game Switch settings. Unofficial fan project; no game assets included, you need your own copy."
+    },
+    {
       "name": "bigburger",
       "url": "https://github.com/allie/bigburger",
       "stars": 11,
@@ -2943,16 +2955,10 @@
       "description": "🎮 An open source retro cloud gaming application, supporting all major retro game systems."
     },
     {
-      "name": "ps4-retranslation",
-      "url": "https://github.com/ExcalZ/ps4-retranslation",
+      "name": "Trofy",
+      "url": "https://github.com/eudanh/Trofy",
       "stars": 11,
-      "description": "A retranslation project for Phantasy Star IV for the Sega Genesis."
-    },
-    {
-      "name": "rico16",
-      "url": "https://github.com/FinochioM/rico16",
-      "stars": 11,
-      "description": "A spiritual successor to PICO-8"
+      "description": "PS5 homebrew for browsing your game library, checking playtime and trophy progress, and revisiting your captures."
     },
     {
       "name": "Folium",
@@ -3039,12 +3045,6 @@
       "description": "Handheld retro console on ESP32-S3: NES/Dendy, Game Boy, Master System and more via Retro-Go. 3D-printed case, wiring diagram, firmware overlay."
     },
     {
-      "name": "The-Legend-of-Zelda-Link-s-Awakening-DX-HD-Alek-s-Ultimate-NX-Edition",
-      "url": "https://github.com/Alexgg1014/The-Legend-of-Zelda-Link-s-Awakening-DX-HD-Alek-s-Ultimate-NX-Edition",
-      "stars": 10,
-      "description": "Nintendo Switch homebrew port of Link's Awakening DX HD (bighead's ladxhd_updated v2.0.8) — 60 fps in handheld, Flip Grip portrait mode with a touch companion panel (map, dungeon, quest guide, items), in-game Switch settings. Unofficial fan project; no game assets included, you need your own copy."
-    },
-    {
       "name": "vector-paint",
       "url": "https://github.com/andmatand/vector-paint",
       "stars": 10,
@@ -3079,6 +3079,12 @@
       "url": "https://github.com/doublegate/RustyNES",
       "stars": 10,
       "description": "[RustyNES] Cycle-accurate Nintendo Entertainment System NES emulator built in pure Rust — 208+ mappers, WebAssembly-ready, GGPO netplay, TAS tools, and RetroAchievements integration for game preservation. \"Precise. Pure. Powerful.\""
+    },
+    {
+      "name": "ps4-retranslation",
+      "url": "https://github.com/ExcalZ/ps4-retranslation",
+      "stars": 10,
+      "description": "A retranslation project for Phantasy Star IV for the Sega Genesis."
     },
     {
       "name": "roborun-nes",
@@ -3279,12 +3285,6 @@
       "description": "Small puzzle game created in PICO-8 for Github Game Off 2022 game jam."
     },
     {
-      "name": "Trofy",
-      "url": "https://github.com/eudanh/Trofy",
-      "stars": 9,
-      "description": "PS5 homebrew for browsing your game library, checking playtime and trophy progress, and revisiting your captures."
-    },
-    {
       "name": "pfe",
       "url": "https://github.com/game-de-it/pfe",
       "stars": 9,
@@ -3435,6 +3435,12 @@
       "description": "Native Sega Dreamcast port of Animal Crossing (GameCube), built on the ACreTeam decompilation. Targets a stock 16 MB retail console: SH-4 CPU-side vertex transform, fixed-function PowerVR renderer, and assets streamed off CD-R. Boots on real hardware and walks the town."
     },
     {
+      "name": "NanoEmu",
+      "url": "https://github.com/tenspav/NanoEmu",
+      "stars": 9,
+      "description": "QEMU emulator for the iPod nano 7G (S5L8747): boots the real RetailOS with a live clickable window, buttons, audio and real disk content"
+    },
+    {
       "name": "search-retro-games",
       "url": "https://github.com/vakila/search-retro-games",
       "stars": 9,
@@ -3457,6 +3463,12 @@
       "url": "https://github.com/Zer0M4n/GB-EMU",
       "stars": 9,
       "description": "GB-EMU is an open-source Game Boy emulator developed for educational purposes. It is written in modern C++17 and compiled with Emscripten to run retro games directly in your browser without plugins."
+    },
+    {
+      "name": "gbsnes-studio",
+      "url": "https://github.com/alekmaul/gbsnes-studio",
+      "stars": 8,
+      "description": "A quick and easy to use drag and drop retro game creator for your favourite handheld video game system"
     },
     {
       "name": "32xHomebrew",
@@ -3639,6 +3651,12 @@
       "description": "Online Development Environment for PYXEL (a retro game engine for Python by @kitao)"
     },
     {
+      "name": "necroassembler",
+      "url": "https://github.com/rdeioris/necroassembler",
+      "stars": 8,
+      "description": "Assemblers for retro CPUs and consoles (6502, 65816, Z80, Game Boy, 68000, ARM, MIPS, PowerPC, SH-2, 8086), written in Rust, with Python bindings and a browser playground"
+    },
+    {
       "name": "ClickTheGame.ICG",
       "url": "https://github.com/salasjimenez/ClickTheGame.ICG",
       "stars": 8,
@@ -3655,12 +3673,6 @@
       "url": "https://github.com/sleepycharlyy/tic2bar.js",
       "stars": 8,
       "description": "Command-line application that uploads TIC-80 cartridges to IPFS and encodes url into barcodes & QR Codes"
-    },
-    {
-      "name": "NanoEmu",
-      "url": "https://github.com/tenspav/NanoEmu",
-      "stars": 8,
-      "description": "QEMU emulator for the iPod nano 7G (S5L8747): boots the real RetailOS with a live clickable window, buttons, audio and real disk content"
     },
     {
       "name": "Wormhole",
@@ -3717,12 +3729,6 @@
       "description": "🐍 Welcome to the classic Snake Game reimagined with the power of Angular! This project brings the beloved retro game to life with a modern twist. Navigate the snake, collect points, and watch out for those tail collisions."
     },
     {
-      "name": "gbsnes-studio",
-      "url": "https://github.com/alekmaul/gbsnes-studio",
-      "stars": 7,
-      "description": "A quick and easy to use drag and drop retro game creator for your favourite handheld video game system"
-    },
-    {
       "name": "argus",
       "url": "https://github.com/amyanger/argus",
       "stars": 7,
@@ -3735,6 +3741,12 @@
       "description": "uRetroEngine is Unity retro game framework with integrated LUA as scripting language"
     },
     {
+      "name": "golden-eye-007-ps2",
+      "url": "https://github.com/anthoo582/golden-eye-007-ps2",
+      "stars": 7,
+      "description": "Port nativo de GoldenEye 007 a PlayStation 2: proyecto en desarrollo, con código fuente compilable y ejecutable. Nueva capa de compatibilidad que reemplaza el hardware de Nintendo 64, sin emulación."
+    },
+    {
       "name": "retrace-mcp",
       "url": "https://github.com/anthoo582/retrace-mcp",
       "stars": 7,
@@ -3745,6 +3757,12 @@
       "url": "https://github.com/bearmade/GoblinSGDK",
       "stars": 7,
       "description": "Goblin is a turn-based RPG game for the Sega Genesis created with SGDK, Sega Genesis Development Kit. It is targeted towards retro-gaming enthusiasts and fans of the classic RPGs of the early 90s."
+    },
+    {
+      "name": "AlphaLemuroid",
+      "url": "https://github.com/BetterCallShiv/AlphaLemuroid",
+      "stars": 7,
+      "description": "All in one emulator for Android!"
     },
     {
       "name": "bluetooth-nes-advantage",
@@ -3853,6 +3871,12 @@
       "url": "https://github.com/Junior-Jones/Bubble-Bobble-NES-Static-Recomp",
       "stars": 7,
       "description": "Static recompilation of Bubble Bobble (NES) for Windows 10 and 11. ROM not included."
+    },
+    {
+      "name": "JoyLauncher",
+      "url": "https://github.com/JyJyLab/JoyLauncher",
+      "stars": 7,
+      "description": "Nintendo Switch homebrew launcher for Pegasus-format retro game collections (RetroArch / PPSSPP)"
     },
     {
       "name": "NEShim",
@@ -3993,6 +4017,12 @@
       "description": "Hashcat for the Nintendo Entertainment System (NES). Mostly a joke, but does work!"
     },
     {
+      "name": "Pepperland-NX",
+      "url": "https://github.com/SantiBros/Pepperland-NX",
+      "stars": 7,
+      "description": "Unofficial Nintendo Switch homebrew port of The Beatles: Rock Band for the Xbox 360 (2009), statically recompiled. Unlock it with your own copy of the game."
+    },
+    {
       "name": "legend-of-elya-genesis",
       "url": "https://github.com/Scottcjn/legend-of-elya-genesis",
       "stars": 7,
@@ -4059,6 +4089,12 @@
       "description": "A simple full-stack LLM based retro game with Solar and Pyxel"
     },
     {
+      "name": "kanso",
+      "url": "https://github.com/v0lumehi/kanso",
+      "stars": 7,
+      "description": "Minimalist GPU-rendered Nintendo Switch 2 homebrew game launcher written in Rust (no_std)"
+    },
+    {
       "name": "n64-lba2",
       "url": "https://github.com/vs-sr-dev/n64-lba2",
       "stars": 7,
@@ -4123,12 +4159,6 @@
       "url": "https://github.com/basxto/gameboy-png-tools",
       "stars": 6,
       "description": "Convert indexed 8bit png to image in gameboy format"
-    },
-    {
-      "name": "AlphaLemuroid",
-      "url": "https://github.com/BetterCallShiv/AlphaLemuroid",
-      "stars": 6,
-      "description": "All in one emulator for Android!"
     },
     {
       "name": "Helii3DS",
@@ -4245,6 +4275,12 @@
       "description": "Retro game and hardware images remastered to vector images."
     },
     {
+      "name": "mw3nx",
+      "url": "https://github.com/dxmxlxtxxn/mw3nx",
+      "stars": 6,
+      "description": "Call of Duty: Modern Warfare 3 (Xbox 360) natively recompiled for Nintendo Switch. Campaign + multiplayer, no emulator."
+    },
+    {
       "name": "HorizonGlide",
       "url": "https://github.com/EBonura/HorizonGlide",
       "stars": 6,
@@ -4335,12 +4371,6 @@
       "description": "Static recompilation of Rock n' Roll Racing (SNES) for Windows 10 and 11. ROM not included."
     },
     {
-      "name": "JoyLauncher",
-      "url": "https://github.com/JyJyLab/JoyLauncher",
-      "stars": 6,
-      "description": "Nintendo Switch homebrew launcher for Pegasus-format retro game collections (RetroArch / PPSSPP)"
-    },
-    {
       "name": "proto16",
       "url": "https://github.com/kaadmy/proto16",
       "stars": 6,
@@ -4363,12 +4393,6 @@
       "url": "https://github.com/leiradel/retroluxury",
       "stars": 6,
       "description": "A retro game library mainly for use with libretro"
-    },
-    {
-      "name": "mcp-romm",
-      "url": "https://github.com/lodordev/mcp-romm",
-      "stars": 6,
-      "description": "MCP server for RomM — browse and manage your retro game library with AI"
     },
     {
       "name": "retrodex",
@@ -4459,12 +4483,6 @@
       "url": "https://github.com/roddyrap/Minesweeper_Gameboy",
       "stars": 6,
       "description": "A gameboy port of the game Minesweeper"
-    },
-    {
-      "name": "Pepperland-NX",
-      "url": "https://github.com/SantiBros/Pepperland-NX",
-      "stars": 6,
-      "description": "Unofficial Nintendo Switch homebrew port of The Beatles: Rock Band for the Xbox 360 (2009), statically recompiled. Unlock it with your own copy of the game."
     },
     {
       "name": "CSpectLauncher",
@@ -4935,16 +4953,16 @@
       "description": "Small 2D Library to make pixel art game by code with Unity. API is heavily inspired by Pico-8. "
     },
     {
+      "name": "mcp-romm",
+      "url": "https://github.com/lodordev/mcp-romm",
+      "stars": 5,
+      "description": "MCP server for RomM — browse and manage your retro game library with AI"
+    },
+    {
       "name": "retro_games",
       "url": "https://github.com/lulu98/retro_games",
       "stars": 5,
       "description": "Retro Games (HTML, CSS, Javascript, PHP)"
-    },
-    {
-      "name": "tg3000-decomp",
-      "url": "https://github.com/MaChInEgUn3/tg3000-decomp",
-      "stars": 5,
-      "description": "Top Gear 3000 (SNES): reference disassembly + readable, portable C, verified routine by routine against the original"
     },
     {
       "name": "hamborgir",
@@ -5079,6 +5097,12 @@
       "description": "A work-in-progess homebrew game for the Gameboy."
     },
     {
+      "name": "LP3-nx",
+      "url": "https://github.com/ramonDias07/LP3-nx",
+      "stars": 5,
+      "description": "Unofficial Nintendo Switch homebrew port of Lost Planet 3 (Xbox 360) on renut_nx_ultimate_base. v0.2 released."
+    },
+    {
       "name": "RetroPieGameboy",
       "url": "https://github.com/rbat05/RetroPieGameboy",
       "stars": 5,
@@ -5185,12 +5209,6 @@
       "url": "https://github.com/UniverseSquared/micro4",
       "stars": 5,
       "description": "Small WIP fantasy console."
-    },
-    {
-      "name": "kanso",
-      "url": "https://github.com/v0lumehi/kanso",
-      "stars": 5,
-      "description": "Minimalist GPU-rendered Nintendo Switch 2 homebrew game launcher written in Rust (no_std)"
     },
     {
       "name": "ndskit",
@@ -5355,6 +5373,12 @@
       "description": "A version of Voultar's SIO-X without the modchip. It's a quick solder switchboard for the Sony PlayStation PSIO flash cartridge."
     },
     {
+      "name": "pspurp",
+      "url": "https://github.com/cosh03/pspurp",
+      "stars": 4,
+      "description": "Play itch.io games on your PSP: RPG Maker 2000/2003, PICO-8, TIC-80, LÖVE, Bitsy, AGS, Ren'Py visual novels and GBA/GB/NES homebrew. Free Windows/Linux app + PSP players."
+    },
+    {
       "name": "PS1-Emulator-Setup-Windows",
       "url": "https://github.com/CreatureLieutenant78/PS1-Emulator-Setup-Windows",
       "stars": 4,
@@ -5395,12 +5419,6 @@
       "url": "https://github.com/DesignedbyAmpersand/Null2",
       "stars": 4,
       "description": "A handheld games console with a 3.2\" screen and all the buttons needed for some retro gaming"
-    },
-    {
-      "name": "mw3nx",
-      "url": "https://github.com/dxmxlxtxxn/mw3nx",
-      "stars": 4,
-      "description": "Call of Duty: Modern Warfare 3 (Xbox 360) natively recompiled for Nintendo Switch. Campaign + multiplayer, no emulator."
     },
     {
       "name": "Snake",
@@ -5547,6 +5565,12 @@
       "description": "A Visual Studio Code extension for Pyxel, a retro game engine for Python"
     },
     {
+      "name": "tg3000-decomp",
+      "url": "https://github.com/MaChInEgUn3/tg3000-decomp",
+      "stars": 4,
+      "description": "Top Gear 3000 (SNES): reference disassembly + readable, portable C, verified routine by routine against the original"
+    },
+    {
       "name": "android-space-invaders",
       "url": "https://github.com/marcosy/android-space-invaders",
       "stars": 4,
@@ -5679,16 +5703,16 @@
       "description": "A retro game programmed in C and 6502 Assembly."
     },
     {
+      "name": "Cheat-Engine-Emulator-Memory-Plugin",
+      "url": "https://github.com/qiuyang1008/Cheat-Engine-Emulator-Memory-Plugin",
+      "stars": 4,
+      "description": "Cheat Engine Emulator Memory Mapping Plugin: auto-detects supported emulators, dynamically resolves Guest/Host addresses, maps console-native memory, and supports custom mapping & targeted scans. Switch: Eden/Ryubing (Yuzu/Ryujinx forks); 3DS Azahar; NDS melonDS; PSP PPSSPP; SNES Snes9x; Nes Mesen. Atmosphère, CWCheat, ARDS & PAR address layouts."
+    },
+    {
       "name": "QPong-PICO-8",
       "url": "https://github.com/QPong/QPong-PICO-8",
       "stars": 4,
       "description": "PICO-8 port of QPong"
-    },
-    {
-      "name": "Wyrmhole",
-      "url": "https://github.com/QuinnPainter/Wyrmhole",
-      "stars": 4,
-      "description": "A fast-paced circular space shooter for the Game Boy!"
     },
     {
       "name": "BlitGS",
@@ -5697,22 +5721,10 @@
       "description": "Retro Game Engine and Fantasy Console"
     },
     {
-      "name": "LP3-nx",
-      "url": "https://github.com/ramonDias07/LP3-nx",
-      "stars": 4,
-      "description": "Unofficial Nintendo Switch homebrew port of Lost Planet 3 (Xbox 360) on renut_nx_ultimate_base. v0.2 released."
-    },
-    {
       "name": "Fuzed-Neo",
       "url": "https://github.com/relminator/Fuzed-Neo",
       "stars": 4,
       "description": "A Puzzle-Platformer homebrew game for the Nintendo DS"
-    },
-    {
-      "name": "n64net",
-      "url": "https://github.com/rgloria/n64net",
-      "stars": 4,
-      "description": "TCP sockets for the Nintendo 64, over a SummerCart64. Real hardware, real packets."
     },
     {
       "name": "console-to-screen",
@@ -5901,12 +5913,6 @@
       "description": "Simple 2 Player 3ds Homebrew Game"
     },
     {
-      "name": "halo-dreamcast",
-      "url": "https://github.com/ZagTheWag-dev/halo-dreamcast",
-      "stars": 4,
-      "description": "Halo: Combat Evolved on the Sega Dreamcast - Halo's Xbox menus, Blood Gulch with bots, and the campaign level Halo, at 30 fps. Bring your own disc; no game data included."
-    },
-    {
       "name": "retroconsole",
       "url": "https://github.com/Zalmotek/retroconsole",
       "stars": 4,
@@ -5989,6 +5995,12 @@
       "url": "https://github.com/Angle-Brackets/PaperBoat-Switch-Port",
       "stars": 3,
       "description": "Paper Mario 64 for Nintendo Switch: a native homebrew port of PaperBoat, the Harbour Masters PC port of Paper Mario. 60 FPS, builds from your own ROM on the console."
+    },
+    {
+      "name": "digimon-super-xros-wars-recomp",
+      "url": "https://github.com/aoxzh/digimon-super-xros-wars-recomp",
+      "stars": 3,
+      "description": "Native PC port of Digimon Story: Super Xros Wars Red (Nintendo DS) by static recompilation — not an emulator. Bring your own ROM; the game builds on your PC on first start. デジモンストーリー スーパークロスウォーズ レッド PC移植 / 数码宝贝物语 超级合体战争 红 PC 移植"
     },
     {
       "name": "retrojam-2017",
@@ -6097,12 +6109,6 @@
       "url": "https://github.com/coprsegrinder/PacAtari8Comp",
       "stars": 3,
       "description": "Faithful C99 port of the Atari 8-bit Pac-Man cartridge game, frame for frame with the original, with a Windows front end (CRT shaders, any frame rate, pads with rumble and light bar, achievements). Bring your own NTSC ROM: none is included."
-    },
-    {
-      "name": "pspurp",
-      "url": "https://github.com/cosh03/pspurp",
-      "stars": 3,
-      "description": "Play itch.io games on your PSP: RPG Maker 2000/2003, PICO-8, TIC-80, LÖVE, Bitsy, AGS, Ren'Py visual novels and GBA/GB/NES homebrew. Free Windows/Linux app + PSP players."
     },
     {
       "name": "ps4-retrobox",
@@ -6255,12 +6261,6 @@
       "description": "ported retro game implementation"
     },
     {
-      "name": "BIOS-Preservation-Tool",
-      "url": "https://github.com/Huntingtonpublicised407/BIOS-Preservation-Tool",
-      "stars": 3,
-      "description": "Organize, verify, and stage retro gaming BIOS files for emulators on Windows, macOS, and Linux"
-    },
-    {
       "name": "Cycle-of-Life",
       "url": "https://github.com/ibrahiimbas/Cycle-of-Life",
       "stars": 3,
@@ -6379,6 +6379,24 @@
       "url": "https://github.com/leoruas/flutter_node",
       "stars": 3,
       "description": "Test app/server for the liquid galaxy retro gaming"
+    },
+    {
+      "name": "mega-raw",
+      "url": "https://github.com/liquid-wq/mega-raw",
+      "stars": 3,
+      "description": "RetroAchievements on real Mega Drive / Genesis hardware via the Mega EverDrive. No emulator, no ROM patch — a custom FPGA mapper reads the game live over USB."
+    },
+    {
+      "name": "raw-nes",
+      "url": "https://github.com/liquid-wq/raw-nes",
+      "stars": 3,
+      "description": "RetroAchievements on real NES hardware via the EverDrive N8 PRO. No emulator, no ROM patch — a custom FPGA bus-snooper mirrors console RAM live over USB."
+    },
+    {
+      "name": "raw-turn",
+      "url": "https://github.com/liquid-wq/raw-turn",
+      "stars": 3,
+      "description": "RetroAchievements on real Sega Saturn hardware via the SAROO. No emulator, no disc patch — a small firmware addition reads the console's work RAM every frame."
     },
     {
       "name": "NucularScience",
@@ -6565,12 +6583,6 @@
       "url": "https://github.com/Rafaelmdcarneiro/zeal-rust",
       "stars": 3,
       "description": "Retro game system compiler/assembler implemented in Rust. (SNES for now) "
-    },
-    {
-      "name": "ramrom-emu-manager",
-      "url": "https://github.com/ramizarif/ramrom-emu-manager",
-      "stars": 3,
-      "description": "Sets up an Android handheld for emulation: emulators, frontends, folders, BIOS checks and health, driven by a controller."
     },
     {
       "name": "emberclutch",
@@ -7035,12 +7047,6 @@
       "description": "Some retro games recreated in C++ with SFML."
     },
     {
-      "name": "digimon-super-xros-wars-recomp",
-      "url": "https://github.com/aoxzh/digimon-super-xros-wars-recomp",
-      "stars": 2,
-      "description": "Native PC port of Digimon Story: Super Xros Wars Red (Nintendo DS) by static recompilation — not an emulator. Bring your own ROM; the game builds on your PC on first start. デジモンストーリー スーパークロスウォーズ レッド PC移植 / 数码宝贝物语 超级合体战争 红 PC 移植"
-    },
-    {
       "name": "pico8gamedevzine",
       "url": "https://github.com/apa64/pico8gamedevzine",
       "stars": 2,
@@ -7237,6 +7243,12 @@
       "url": "https://github.com/datdadev/Retromania",
       "stars": 2,
       "description": "Join the nostalgia and embark on a retro gaming journey!"
+    },
+    {
+      "name": "Aetherium3DS",
+      "url": "https://github.com/deathbygin/Aetherium3DS",
+      "stars": 2,
+      "description": "Aetherium: combine elements, discover the world. A 3DS homebrew game."
     },
     {
       "name": "nesty",
@@ -7755,24 +7767,6 @@
       "description": "Make retro gaming text in Gimp using this plugin"
     },
     {
-      "name": "mega-raw",
-      "url": "https://github.com/liquid-wq/mega-raw",
-      "stars": 2,
-      "description": "RetroAchievements on real Mega Drive / Genesis hardware via the Mega EverDrive. No emulator, no ROM patch — a custom FPGA mapper reads the game live over USB."
-    },
-    {
-      "name": "raw-nes",
-      "url": "https://github.com/liquid-wq/raw-nes",
-      "stars": 2,
-      "description": "RetroAchievements on real NES hardware via the EverDrive N8 PRO. No emulator, no ROM patch — a custom FPGA bus-snooper mirrors console RAM live over USB."
-    },
-    {
-      "name": "raw-turn",
-      "url": "https://github.com/liquid-wq/raw-turn",
-      "stars": 2,
-      "description": "RetroAchievements on real Sega Saturn hardware via the SAROO. No emulator, no disc patch — a small firmware addition reads the console's work RAM every frame."
-    },
-    {
       "name": "retromount",
       "url": "https://github.com/lloydsmart/retromount",
       "stars": 2,
@@ -8049,10 +8043,10 @@
       "description": "🐱 Procedurally-generated achievements with AI artwork.  A CRT-style retro game prototype featuring dynamic achievement generation,  custom workshop, and Steam vision. Press the button, let the cat decide.  #html5 #threejs #procedural-generation #ai-art"
     },
     {
-      "name": "Cheat-Engine-Emulator-Memory-Plugin",
-      "url": "https://github.com/qiuyang1008/Cheat-Engine-Emulator-Memory-Plugin",
+      "name": "ramrom-emu-manager",
+      "url": "https://github.com/ramizarif/ramrom-emu-manager",
       "stars": 2,
-      "description": "Cheat Engine Emulator Memory Mapping Plugin: auto-detects supported emulators, dynamically resolves Guest/Host addresses, maps console-native memory, and supports custom mapping & targeted scans. Switch: Eden/Ryubing (Yuzu/Ryujinx forks); 3DS Azahar; NDS melonDS; PSP PPSSPP; SNES Snes9x; Nes Mesen. Atmosphère, CWCheat, ARDS & PAR address layouts."
+      "description": "Sets up an Android handheld for emulation: emulators, frontends, folders, BIOS checks and health, driven by a controller."
     },
     {
       "name": "Classic-Cart-Studio",
@@ -8361,6 +8355,12 @@
       "description": "Universal retro game library converter for RetroArch, ROCKNIX, EmulationStation, ES-DE, Pegasus and more."
     },
     {
+      "name": "Synthesis",
+      "url": "https://github.com/Tikilou/Synthesis",
+      "stars": 2,
+      "description": "Native Linux piano practice, MIDI playback, score editing and retro game music transcription in Rust."
+    },
+    {
       "name": "lasertank-pico8",
       "url": "https://github.com/tobiasvl/lasertank-pico8",
       "stars": 2,
@@ -8487,6 +8487,12 @@
       "description": "Extra Credits Holiday 2018 Game Jam entry"
     },
     {
+      "name": "SkyPortal",
+      "url": "https://github.com/Wheels56/SkyPortal",
+      "stars": 2,
+      "description": "Emulate the Skylanders Portal of Power on a softmodded Wii. A d2x cIOS module links the Wii to a PC app over Wi-Fi (or a Raspberry Pi Pico over USB), and the app puts your own figure dumps on the portal: two players, a portal for traps, items and vehicles, a 3D Skylands stage, and safe saving. No game or console data included."
+    },
+    {
       "name": "mini-mines",
       "url": "https://github.com/wsasaki01/mini-mines",
       "stars": 2,
@@ -8557,6 +8563,12 @@
       "url": "https://github.com/abarichello/vida",
       "stars": 1,
       "description": "Homebrew Game of Life on Nintendo 3DS"
+    },
+    {
+      "name": "rxpce",
+      "url": "https://github.com/ACoward-Kakuyomu/rxpce",
+      "stars": 1,
+      "description": "A PC Engine / TurboGrafx-16 emulator for Windows 11 x64, based on xpce. Supports HuCard, CD-ROM², SUPER CD-ROM², and CHD."
     },
     {
       "name": "BIRD-HUNT",
@@ -8709,6 +8721,12 @@
       "description": "2D platformer created with PICO-8"
     },
     {
+      "name": "GameBruh",
+      "url": "https://github.com/CassideousxD/GameBruh",
+      "stars": 1,
+      "description": "A Nintendo Game Boy (DMG) emulator written in modern C++ with SDL3."
+    },
+    {
       "name": "FC3D",
       "url": "https://github.com/cat-in-the-dark/FC3D",
       "stars": 1,
@@ -8793,12 +8811,6 @@
       "description": "Sync your retro gaming collection from Myrient. Fast, smart, parallel."
     },
     {
-      "name": "rom_player_by_coops",
-      "url": "https://github.com/coooooooooooops/rom_player_by_coops",
-      "stars": 1,
-      "description": "ROM Player by Coops — play retro games in your browser. NES, SNES, GBA, N64, PS1, PSP, NDS, Genesis, Game Boy & more. PWA with save states, rewind, cloud saves, cover art, and Linkup Room. Free + Premium ($3 AUD/month)."
-    },
-    {
       "name": "gb-homebrew-tools",
       "url": "https://github.com/corvance/gb-homebrew-tools",
       "stars": 1,
@@ -8809,12 +8821,6 @@
       "url": "https://github.com/cosh03/pspurp-launcher",
       "stars": 1,
       "description": "PSPURP launcher: a native PSP home screen with game covers that starts RPG Maker, PICO-8, TIC-80, LÖVE, Bitsy, AGS, Ren'Py and RetroArch games from one XMB icon and comes back after you quit. C + sceGu homebrew for custom firmware PSPs."
-    },
-    {
-      "name": "emuflow",
-      "url": "https://github.com/cpdekok/emuflow",
-      "stars": 1,
-      "description": "Automated emulator deployment, configuration & management for Android retro handhelds"
     },
     {
       "name": "facetious-puzzle",
@@ -8839,18 +8845,6 @@
       "url": "https://github.com/crestcarrierraise/yuzu-emulator-nintendo-switch-tutorial",
       "stars": 1,
       "description": "Master setup and configuration with this straightforward tutorial for the Yuzu Nintendo Switch emulator. Learn how to optimize graphics settings, manage keys and firmware, and launch your favorite Switch games smoothly on your PC."
-    },
-    {
-      "name": "cupid-ps1",
-      "url": "https://github.com/cupidthecat/cupid-ps1",
-      "stars": 1,
-      "description": "C11 PlayStation 1 emulator for Linux featuring SDL2, CPU recompilation, software/OpenGL rendering, PGXP, SPU audio, save states, and extensive disc-format support."
-    },
-    {
-      "name": "ROMify",
-      "url": "https://github.com/CURSOR-IT/ROMify",
-      "stars": 1,
-      "description": "🕹️ ROMify – webbasierter Retro-Emulator für Handy & PC. Login, Cloud-Saves, Erfolge und ein Katalog mit freien Homebrew-ROMs."
     },
     {
       "name": "bubble-blaster",
@@ -8893,12 +8887,6 @@
       "url": "https://github.com/dionrhys/chip8-games",
       "stars": 1,
       "description": "Homebrew games for the CHIP-8 platform"
-    },
-    {
-      "name": "river_raid",
-      "url": "https://github.com/djdron/river_raid",
-      "stars": 1,
-      "description": "River Raid (Atari 800, 1982) investigation and C++ port for Windows, Linux and macOS: logic and sound match the original 1:1. Bring your own ROM."
     },
     {
       "name": "CGB-Bit",
@@ -8965,12 +8953,6 @@
       "url": "https://github.com/emugameslist/emugameslist.github.io",
       "stars": 1,
       "description": "This project aims to compile a list of retro games playable on emulators."
-    },
-    {
-      "name": "retro-emulation-hub",
-      "url": "https://github.com/EndPsychologistRush/retro-emulation-hub",
-      "stars": 1,
-      "description": "Organize and launch your classic video game library seamlessly from a unified, elegant retro interface. Effortlessly run nostalgic titles across multiple systems with customizable controls, filter options, and instant save states."
     },
     {
       "name": "snake_portable",
@@ -9045,18 +9027,6 @@
       "description": "Sinclair ZX Spectrum 16K Ocean Transversion 1984 game clone on PICO-8"
     },
     {
-      "name": "Chip8-Emulator",
-      "url": "https://github.com/fradosavljevic/Chip8-Emulator",
-      "stars": 1,
-      "description": "A lightweight, C-based CHIP-8 emulator designed for educational purposes."
-    },
-    {
-      "name": "frame-gride-online",
-      "url": "https://github.com/frame-gride/frame-gride-online",
-      "stars": 1,
-      "description": "Unofficial notes, tools and a stand-alone server for FRAME GRIDE (Dreamcast) netplay. Now on Flycast DCNet."
-    },
-    {
       "name": "snes-mods",
       "url": "https://github.com/frederico-kluser/snes-mods",
       "stars": 1,
@@ -9109,6 +9079,12 @@
       "url": "https://github.com/gapolli/fantasyconsole",
       "stars": 1,
       "description": "A modular, multi-environment fantasy console engine and integrated IDE written in Rust. Natively executes retro cartridges matching both PICO-8 and TIC-80 hardware standards up to 60 FPS, powered by a pure CPU software rasterizer, local 4-player matrix, and a cross-platform SDL2 backend without infringing on intellectual property."
+    },
+    {
+      "name": "3do-dev",
+      "url": "https://github.com/geekychris/3do-dev",
+      "stars": 1,
+      "description": "Modern 3DO Interactive Multiplayer dev kit: Norcroft toolchain in Docker, patched Opera emulator with GDB server + remote-control API, MCP server for Claude Code, demo + tests"
     },
     {
       "name": "PocketGB",
@@ -9217,6 +9193,12 @@
       "url": "https://github.com/jacksonhyde/picobuild",
       "stars": 1,
       "description": "A Gulp based build and publishing system for Pico-8 cartridges"
+    },
+    {
+      "name": "Ultra-Library",
+      "url": "https://github.com/jak-line/Ultra-Library",
+      "stars": 1,
+      "description": "Retro games in your browser with built-in emulation."
     },
     {
       "name": "ds-hack-emu",
@@ -9363,6 +9345,18 @@
       "description": "PICO-8 games and curiosities"
     },
     {
+      "name": "retro-arcade",
+      "url": "https://github.com/Junatum/retro-arcade",
+      "stars": 1,
+      "description": "Play classic retro games in your browser, powered by SmartSafeHub on OpenWrt. Offline, lightweight, and easy to use."
+    },
+    {
+      "name": "Mega-Man-2-NES-Static-Recomp",
+      "url": "https://github.com/Junior-Jones/Mega-Man-2-NES-Static-Recomp",
+      "stars": 1,
+      "description": "Static recompilation of Mega Man 2 (NES) for Windows 10 and 11. ROM not included."
+    },
+    {
       "name": "Mega-Man-6-NES-Static-Recomp",
       "url": "https://github.com/Junior-Jones/Mega-Man-6-NES-Static-Recomp",
       "stars": 1,
@@ -9391,6 +9385,12 @@
       "url": "https://github.com/kepikoi/piquarium",
       "stars": 1,
       "description": "🐠 That classic After Dark Fish screensaver for your PICO-8"
+    },
+    {
+      "name": "gdleen-snes-english",
+      "url": "https://github.com/Kermys/gdleen-snes-english",
+      "stars": 1,
+      "description": "Uncensored English fan translation & open-source zero-ASM build toolchain for Gdleen (SNES / Super Famicom, SETA 1991). Download .bps patch via Releases."
     },
     {
       "name": "qico",
@@ -9433,12 +9433,6 @@
       "url": "https://github.com/lenrar/snail-mail",
       "stars": 1,
       "description": "A pico-8 game that has the user, as a snail, deliver mail."
-    },
-    {
-      "name": "nosebleed",
-      "url": "https://github.com/longjoel/nosebleed",
-      "stars": 1,
-      "description": "Web-first libretro runtime for low-latency browser emulation streaming"
     },
     {
       "name": "pico8-l10n",
@@ -9541,6 +9535,18 @@
       "url": "https://github.com/monteslu/gba_lua_sdk",
       "stars": 1,
       "description": "Write Game Boy Advance games in PICO-8-flavored Lua, ahead-of-time compiled to native ARM. Hardware sprites, Mode 7, music, bundled WASM toolchain."
+    },
+    {
+      "name": "romdeck",
+      "url": "https://github.com/monteslu/romdeck",
+      "stars": 1,
+      "description": "A zero-config cross-platform retro game library. Every game runs in its own crash-isolated player window, powered by retroemu's libretro WASM cores."
+    },
+    {
+      "name": "retro-box",
+      "url": "https://github.com/moonin1228/retro-box",
+      "stars": 1,
+      "description": "브라우저에서 실행되는 Game Boy 에뮬레이터. 설치 없이 바로 플레이, 드래그앤드롭으로 ROM 로드, 자동 세이브, 모바일 지원."
     },
     {
       "name": "ds-chewing-boy",
@@ -9711,6 +9717,12 @@
       "description": "See how I progress in my gamedev with Godot, PICO-8"
     },
     {
+      "name": "esphome-emulator",
+      "url": "https://github.com/p1ngb4ck/esphome-emulator",
+      "stars": 1,
+      "description": "A game emulator app for ESPHome on the ESP32-P4: NES, Game Boy, Master System, PC Engine, Lynx, MSX, Game & Watch, SNES and Mega Drive with hardware scaling."
+    },
+    {
       "name": "nokiajam-pico8-template",
       "url": "https://github.com/pancelor/nokiajam-pico8-template",
       "stars": 1,
@@ -9837,12 +9849,6 @@
       "description": "Fast Wii-style game launcher for homebrew setups: Wii, GameCube, N64 and retro consoles in one library, with covers, cheats and cloud saves"
     },
     {
-      "name": "Heartlight",
-      "url": "https://github.com/Quaerendir/Heartlight",
-      "stars": 1,
-      "description": "Heartlight (Atari 8-bit, Janusz Pelc 1990, Tajemnice ATARI 1/91): type-in listing extracted, 6502 code disassembled, rules reconstructed into a deterministic Python engine with a pygame front end"
-    },
-    {
       "name": "vibeMulator",
       "url": "https://github.com/quanliew28/vibeMulator",
       "stars": 1,
@@ -9903,6 +9909,12 @@
       "description": "SDK for the Avenell Cyclorama, a 1987 console that never existed: hardware manual, deterministic emulator, CYASM assembler, SCRIM compiler, conformance suite, tutorials."
     },
     {
+      "name": "ngba",
+      "url": "https://github.com/rickhfg/ngba",
+      "stars": 1,
+      "description": "Lightweight, high-performance Game Boy Advance emulator written in modern C++ with native execution."
+    },
+    {
       "name": "psp-game-preview-crop",
       "url": "https://github.com/robvagin/psp-game-preview-crop",
       "stars": 1,
@@ -9937,12 +9949,6 @@
       "url": "https://github.com/salty-max/picobricks",
       "stars": 1,
       "description": "A breakout clone in lua for pico-8"
-    },
-    {
-      "name": "CSpectScanlines",
-      "url": "https://github.com/Saxabar/CSpectScanlines",
-      "stars": 1,
-      "description": "TV-style scanlines plugin for the CSpect ZX Spectrum Next emulator (Windows)"
     },
     {
       "name": "vireye_apps",
@@ -10023,12 +10029,6 @@
       "description": "A Scratch-like visual block programming tool for creating Nintendo 3DS homebrew games, built with Electron."
     },
     {
-      "name": "snes-dsp4",
-      "url": "https://github.com/StackBlender/snes-dsp4",
-      "stars": 1,
-      "description": "A free, clean-room implementation of the DSP-4, the NEC maths coprocessor in Top Gear 3000, so SNES emulators can run it without the original chip's program."
-    },
-    {
       "name": "ps1-rs-game",
       "url": "https://github.com/StanislavSeregin/ps1-rs-game",
       "stars": 1,
@@ -10089,6 +10089,12 @@
       "description": "Lua definitions for the PICO-8 Fantasy Console"
     },
     {
+      "name": "Snake-WebRTC",
+      "url": "https://github.com/tealaforgia/Snake-WebRTC",
+      "stars": 1,
+      "description": "Retro Snake game with 1P/2P modes, WebRTC LAN multiplayer, WebGPU HDR rendering. A modern, hyper-portable take on the classic retro game."
+    },
+    {
       "name": "SF3000-Custom-Games-Guide",
       "url": "https://github.com/technewbiejo/SF3000-Custom-Games-Guide",
       "stars": 1,
@@ -10113,6 +10119,12 @@
       "description": "A Gameboy game written in GB Studio"
     },
     {
+      "name": "GBAR5",
+      "url": "https://github.com/thereal47Ronin/GBAR5",
+      "stars": 1,
+      "description": "Game Boy Advance emulation for the PS5 - mGBA core, native homebrew app, RetroAchievements, cheats, saves and a shelf, in one title."
+    },
+    {
       "name": "cnc-generals-ps5",
       "url": "https://github.com/TheRealRetro/cnc-generals-ps5",
       "stars": 1,
@@ -10125,12 +10137,6 @@
       "description": "Unofficial Game Boy Color demake of Krystman's PICO-8 card game High Stakes. Runs on GBC, ModRetro Chromatic and emulators."
     },
     {
-      "name": "Synthesis",
-      "url": "https://github.com/Tikilou/Synthesis",
-      "stars": 1,
-      "description": "Native Linux piano practice, MIDI playback, score editing and retro game music transcription in Rust."
-    },
-    {
       "name": "pico8-platform-shooter",
       "url": "https://github.com/tkbremnes/pico8-platform-shooter",
       "stars": 1,
@@ -10141,12 +10147,6 @@
       "url": "https://github.com/tobiasvl/language-pico-8",
       "stars": 1,
       "description": "PICO-8 language support in Atom (unmaintained fork)"
-    },
-    {
-      "name": "retrodesk",
-      "url": "https://github.com/tsvb/retrodesk",
-      "stars": 1,
-      "description": "The Retroid Pocket 6 experience for Windows desktops: a controller-first emulation frontend with one-click emulator installs and an in-game Game Assist overlay."
     },
     {
       "name": "picofetch",
@@ -10179,10 +10179,10 @@
       "description": "Universal-Team Homebrew Game Sets for 3DEins, 3DZwei, 3DVier etc."
     },
     {
-      "name": "GameCatOnline",
-      "url": "https://github.com/valenbine/GameCatOnline",
+      "name": "Quadnesis",
+      "url": "https://github.com/v-ein/Quadnesis",
       "stars": 1,
-      "description": "PC-first multi-platform retro gaming site with EmulatorJS, React, Express, and an admin dashboard for ROM and cover management."
+      "description": "An Arduino-based multitap device for Sega Genesis / Mega Drive."
     },
     {
       "name": "roli_80_public",
@@ -10239,16 +10239,16 @@
       "description": "Emulator for the ZAPiT Game Wave Family Entertainment System (HLE of the ZIT Lua engine)"
     },
     {
+      "name": "wskit",
+      "url": "https://github.com/vs-sr-dev/wskit",
+      "stars": 1,
+      "description": "Bandai WonderSwan / WonderSwan Color reverse engineering and static recompilation: a V30MZ-to-C++ recompiler and a display/sound/cartridge runtime under it; the whole library runs native, frame-identical to the interpreter."
+    },
+    {
       "name": "glaux-website",
       "url": "https://github.com/Vulpix-Strix/glaux-website",
       "stars": 1,
       "description": "Official website and documentation for Glaux, a fantasy console for creating and playing retro-inspired games."
-    },
-    {
-      "name": "vuretro",
-      "url": "https://github.com/vunguyenvu35/vuretro",
-      "stars": 1,
-      "description": "Cross-platform retro game frontend built with Rust, Tauri and Svelte. Runs Neo Geo, PS1, SNES and GBA through libretro cores. Game library, controls, macros, save states."
     },
     {
       "name": "w4-lander",
@@ -10275,12 +10275,6 @@
       "description": "A fixed shooter game for PICO-8"
     },
     {
-      "name": "SkyPortal",
-      "url": "https://github.com/Wheels56/SkyPortal",
-      "stars": 1,
-      "description": "Emulate the Skylanders Portal of Power on a softmodded Wii. A d2x cIOS module links the Wii to a PC app over Wi-Fi (or a Raspberry Pi Pico over USB), and the app puts your own figure dumps on the portal: two players, a portal for traps, items and vehicles, a 3D Skylands stage, and safe saving. No game or console data included."
-    },
-    {
       "name": "nook",
       "url": "https://github.com/WilliamJohnDavisIII/nook",
       "stars": 1,
@@ -10297,18 +10291,6 @@
       "url": "https://github.com/woofers/ludum-dare-44",
       "stars": 1,
       "description": "🎲 Ludum Dare Game Jam Entry"
-    },
-    {
-      "name": "Web-Based-Emulator",
-      "url": "https://github.com/x1n-Q/Web-Based-Emulator",
-      "stars": 1,
-      "description": ""
-    },
-    {
-      "name": "NEStalgia",
-      "url": "https://github.com/Xalechim/NEStalgia",
-      "stars": 1,
-      "description": "NEStalgia podcast: a chronological exploration of every NES game. Show notes, transcripts, research and cover art."
     },
     {
       "name": "3dsrps",
@@ -10329,16 +10311,16 @@
       "description": "A game I made learning how to program for the nes"
     },
     {
-      "name": "retrocloud-web-emulator",
-      "url": "https://github.com/yasir7720/retrocloud-web-emulator",
-      "stars": 1,
-      "description": "EmulatorJS tabanlı, tarayıcı içinde çalışan retro oyun portalı prototipi."
-    },
-    {
       "name": "Longshot_ps5",
       "url": "https://github.com/yeistark/Longshot_ps5",
       "stars": 1,
       "description": "Longshot (OOT recompilation) as a native PS5 homebrew title: the game's code compiled for the console, graphics on Vulkan    through Mesa's RADV. Build it from your own copy of the game; no game files included."
+    },
+    {
+      "name": "pixel-time-machine",
+      "url": "https://github.com/Zchary1106/pixel-time-machine",
+      "stars": 1,
+      "description": "像素时光机 — NES Web 模拟器"
     },
     {
       "name": "The-Silent-Mangrove-3DS",
@@ -10501,12 +10483,6 @@
       "url": "https://github.com/asimmons91/pico-lsp",
       "stars": 0,
       "description": "PICO-8 language server with LuaCATS types, cart budgets, formatting, and Neovim/Helix/VS Code support."
-    },
-    {
-      "name": "Cabilete-Paero-s-Retro-Hub",
-      "url": "https://github.com/AStRO-OG/Cabilete-Paero-s-Retro-Hub",
-      "stars": 0,
-      "description": "\"Paero's Retro Hub — discover homebrew games, fan translations, patches, mods, and guides for classic gaming systems.\""
     },
     {
       "name": "ColossalCaveAdventure3DS",
@@ -10825,6 +10801,12 @@
       "url": "https://github.com/dannyboyjaros/switchclassof09",
       "stars": 0,
       "description": "Nintendo Switch homebrew port of Class of '09 (source)"
+    },
+    {
+      "name": "Dany-s-Homebrew-Games-AppStore",
+      "url": "https://github.com/DanyBOMB/Dany-s-Homebrew-Games-AppStore",
+      "stars": 0,
+      "description": "An appstore for my homebrew games! "
     },
     {
       "name": "little-league",
@@ -11193,6 +11175,18 @@
       "description": "my first homebrew n64 game powered by libdragon"
     },
     {
+      "name": "cartty",
+      "url": "https://github.com/h0rv/cartty",
+      "stars": 0,
+      "description": "A fantasy console cartridge player for the terminal."
+    },
+    {
+      "name": "phase8",
+      "url": "https://github.com/h0rv/phase8",
+      "stars": 0,
+      "description": "A Lua toolchain for PICO-8."
+    },
+    {
       "name": "rectangle-rumble-gba",
       "url": "https://github.com/Hanbry/rectangle-rumble-gba",
       "stars": 0,
@@ -11503,6 +11497,12 @@
       "url": "https://github.com/jqrsound/games",
       "stars": 0,
       "description": "Indie games by a sound designer — 1-bit Game Boy adventures and C-based text thrillers. Playable on itch.io."
+    },
+    {
+      "name": "ff7-3ds",
+      "url": "https://github.com/jrbarkin/ff7-3ds",
+      "stars": 0,
+      "description": "Native Nintendo 3DS port of Final Fantasy VII, built on the reconstructed PC source (ff7-pc-decomp). Not an emulator. Bring your own Steam copy."
     },
     {
       "name": "Fragile_Panic_GBA",
@@ -11959,6 +11959,12 @@
       "url": "https://github.com/N1lten/hvq_extractor",
       "stars": 0,
       "description": "A work in progress CLI tool for extracting .hvq and .hvqm files from N64/64DD rom files."
+    },
+    {
+      "name": "romhack-srwf-saturn",
+      "url": "https://github.com/nabu1979/romhack-srwf-saturn",
+      "stars": 0,
+      "description": "ROM hack adding prologue fast-forward and battle skipping with result overlays to Sega Saturn Super Robot Wars F and F Final."
     },
     {
       "name": "rc-pico8-shoot-em-up",
@@ -12777,6 +12783,12 @@
       "description": "hehe coming soon... i think :)"
     },
     {
+      "name": "blueredandpurple-fantasy-VM",
+      "url": "https://github.com/stussysenik/blueredandpurple-fantasy-VM",
+      "stars": 0,
+      "description": "A tiny fantasy console for making, sharing, and playing 12-bit cartridges. Fennel → Lua → Fengari. In the browser. With CRT glow."
+    },
+    {
       "name": "sokovirus-pico8",
       "url": "https://github.com/suspicious-smoke/sokovirus-pico8",
       "stars": 0,
@@ -12925,6 +12937,12 @@
       "url": "https://github.com/thomasmichaelwallace/pico-8-games",
       "stars": 0,
       "description": "Games (mostly for weekly-game-jam) written with PICO-8"
+    },
+    {
+      "name": "obaa-yaa",
+      "url": "https://github.com/thriftydorcas/obaa-yaa",
+      "stars": 0,
+      "description": "OBAA YAA From TEMA GAME CENTER, a homebrew Game Boy Color collection for ModRetro Chromatic."
     },
     {
       "name": "cleaninguptheroad",
