@@ -20,18 +20,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Search the web for new places
+      - name: Discover candidates and publish the report
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node scripts/discover.mjs
-      - name: Commit new candidates when there are any
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add discovery/
-          if git diff --cached --quiet; then
-            echo "No new candidates."
-          else
-            git commit -m "chore: update daily discovery report"
-            git push
-          fi
+          DISCOVERY_BRANCH: ${{ github.event.repository.default_branch }}
+        run: bash scripts/publish-discovery.sh
