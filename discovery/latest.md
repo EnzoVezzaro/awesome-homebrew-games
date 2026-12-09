@@ -1,6 +1,6 @@
 # Homebrew discovery report
 
-Last checked: 2026-12-08
+Last checked: 2026-12-09
 
 ## New candidates
 
@@ -8,24 +8,24 @@ No new candidates today.
 
 ## Most starred GitHub projects
 
-Top 50 of 2239 repositories found across all GitHub queries.
+Top 50 of 2249 repositories found across all GitHub queries.
 
 | Project | Stars | URL |
 | --- | --- | --- |
-| pyxel | 18718 | https://github.com/kitao/pyxel |
+| pyxel | 18721 | https://github.com/kitao/pyxel |
 | OpenEmu | 17892 | https://github.com/OpenEmu/OpenEmu |
-| gb-studio | 9481 | https://github.com/chrismaltby/gb-studio |
-| TIC-80 | 6243 | https://github.com/nesbox/TIC-80 |
+| gb-studio | 9483 | https://github.com/chrismaltby/gb-studio |
+| TIC-80 | 6244 | https://github.com/nesbox/TIC-80 |
 | awesome-PICO-8 | 3099 | https://github.com/pico-8/awesome-PICO-8 |
 | cloud-game | 2485 | https://github.com/giongto35/cloud-game |
 | retrom | 2110 | https://github.com/JMBeresford/retrom |
 | PixelVision8 | 1782 | https://github.com/PixelVision8/PixelVision8 |
-| wasm4 | 1553 | https://github.com/aduros/wasm4 |
-| overdrive | 1506 | https://github.com/MyLuxy/overdrive |
-| iss_pc | 1331 | https://github.com/HayatoG/iss_pc |
-| RetroDECK | 1329 | https://github.com/RetroDECK/RetroDECK |
-| pound | 1236 | https://github.com/pound-emu/pound |
-| retroassembly | 1171 | https://github.com/arianrhodsandlot/retroassembly |
+| wasm4 | 1555 | https://github.com/aduros/wasm4 |
+| overdrive | 1514 | https://github.com/MyLuxy/overdrive |
+| iss_pc | 1335 | https://github.com/HayatoG/iss_pc |
+| RetroDECK | 1328 | https://github.com/RetroDECK/RetroDECK |
+| pound | 1235 | https://github.com/pound-emu/pound |
+| retroassembly | 1170 | https://github.com/arianrhodsandlot/retroassembly |
 | pvsneslib | 1141 | https://github.com/alekmaul/pvsneslib |
 | retroboy | 1035 | https://github.com/smparsons/retroboy |
 | gamebub | 1014 | https://github.com/elipsitz/gamebub |
@@ -36,24 +36,24 @@ Top 50 of 2239 repositories found across all GitHub queries.
 | fake-08 | 892 | https://github.com/jtothebell/fake-08 |
 | ManicEMU | 696 | https://github.com/Manic-EMU/ManicEMU |
 | cave-story-md | 675 | https://github.com/andwn/cave-story-md |
-| DreamShell | 570 | https://github.com/DC-SWAT/DreamShell |
-| romarr | 569 | https://github.com/BlizzHacker/romarr |
+| romarr | 572 | https://github.com/BlizzHacker/romarr |
+| DreamShell | 571 | https://github.com/DC-SWAT/DreamShell |
 | esplay-retro-emulation | 532 | https://github.com/pebri86/esplay-retro-emulation |
 | spaceShooter | 527 | https://github.com/tasdikrahman/spaceShooter |
 | game-and-watch-retro-go | 493 | https://github.com/kbeckmann/game-and-watch-retro-go |
 | opensurge | 489 | https://github.com/alemart/opensurge |
 | PS5X360 | 429 | https://github.com/BrinooTk/PS5X360 |
-| EmuFive | 419 | https://github.com/blue0x1/EmuFive |
+| EmuFive | 423 | https://github.com/blue0x1/EmuFive |
 | picotool | 408 | https://github.com/dansanderson/picotool |
 | Celeste-Classic-GBA | 404 | https://github.com/JeffRuLz/Celeste-Classic-GBA |
-| RetroPlug | 399 | https://github.com/tommitytom/RetroPlug |
-| NFSU2Recomp | 380 | https://github.com/TalhaMudo/NFSU2Recomp |
+| RetroPlug | 400 | https://github.com/tommitytom/RetroPlug |
+| NFSU2Recomp | 381 | https://github.com/TalhaMudo/NFSU2Recomp |
 | hUGETracker | 379 | https://github.com/SuperDisk/hUGETracker |
 | 240pTestSuite | 375 | https://github.com/ArtemioUrbina/240pTestSuite |
 | exodium | 370 | https://github.com/tvollstaedt/exodium |
 | scumm-8 | 362 | https://github.com/Liquidream/scumm-8 |
-| goldeneye-pc-port | 353 | https://github.com/jkdansereau/goldeneye-pc-port |
-| OpenROM | 330 | https://github.com/M5Devs/OpenROM |
+| goldeneye-pc-port | 354 | https://github.com/jkdansereau/goldeneye-pc-port |
+| OpenROM | 331 | https://github.com/M5Devs/OpenROM |
 | tobutobugirl | 308 | https://github.com/SimonLarsen/tobutobugirl |
 | gba-link-connection | 303 | https://github.com/afska/gba-link-connection |
 | retro8 | 299 | https://github.com/Jakz/retro8 |
@@ -67,7 +67,7 @@ Top 50 of 2239 repositories found across all GitHub queries.
 
 ## Stats
 
-NEW=0  BLOCKED=5  SOURCES=12  RAW=9602  KNOWN=71  SEEN=168  GH_QUERIES=90  GH_REQUESTS=153  GH_REPOS=2239
+NEW=0  BLOCKED=5  SOURCES=12  RAW=9621  KNOWN=71  SEEN=168  GH_QUERIES=90  GH_REQUESTS=153  GH_REPOS=2249
 
 ## Blocked / manual check
 
