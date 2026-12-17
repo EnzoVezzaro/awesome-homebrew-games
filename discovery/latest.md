@@ -1,6 +1,6 @@
 # Homebrew discovery report
 
-Last checked: 2026-12-16
+Last checked: 2026-12-17
 
 ## New candidates
 
@@ -8,11 +8,11 @@ No new candidates today.
 
 ## Most starred GitHub projects
 
-Top 50 of 2303 repositories found across all GitHub queries.
+Top 50 of 2305 repositories found across all GitHub queries.
 
 | Project | Stars | URL |
 | --- | --- | --- |
-| pyxel | 18737 | https://github.com/kitao/pyxel |
+| pyxel | 18735 | https://github.com/kitao/pyxel |
 | OpenEmu | 17900 | https://github.com/OpenEmu/OpenEmu |
 | gb-studio | 9490 | https://github.com/chrismaltby/gb-studio |
 | TIC-80 | 6245 | https://github.com/nesbox/TIC-80 |
@@ -20,12 +20,12 @@ Top 50 of 2303 repositories found across all GitHub queries.
 | cloud-game | 2483 | https://github.com/giongto35/cloud-game |
 | retrom | 2118 | https://github.com/JMBeresford/retrom |
 | PixelVision8 | 1784 | https://github.com/PixelVision8/PixelVision8 |
-| wasm4 | 1558 | https://github.com/aduros/wasm4 |
-| overdrive | 1547 | https://github.com/MyLuxy/overdrive |
-| iss_pc | 1356 | https://github.com/HayatoG/iss_pc |
+| wasm4 | 1559 | https://github.com/aduros/wasm4 |
+| overdrive | 1549 | https://github.com/MyLuxy/overdrive |
+| iss_pc | 1358 | https://github.com/HayatoG/iss_pc |
 | RetroDECK | 1335 | https://github.com/RetroDECK/RetroDECK |
 | pound | 1233 | https://github.com/pound-emu/pound |
-| retroassembly | 1171 | https://github.com/arianrhodsandlot/retroassembly |
+| retroassembly | 1172 | https://github.com/arianrhodsandlot/retroassembly |
 | pvsneslib | 1141 | https://github.com/alekmaul/pvsneslib |
 | retroboy | 1036 | https://github.com/smparsons/retroboy |
 | gamebub | 1018 | https://github.com/elipsitz/gamebub |
@@ -34,19 +34,19 @@ Top 50 of 2303 repositories found across all GitHub queries.
 | qengine | 896 | https://github.com/klaussilveira/qengine |
 | picolove | 896 | https://github.com/picolove/picolove |
 | fake-08 | 894 | https://github.com/jtothebell/fake-08 |
-| ManicEMU | 712 | https://github.com/Manic-EMU/ManicEMU |
+| ManicEMU | 715 | https://github.com/Manic-EMU/ManicEMU |
 | cave-story-md | 674 | https://github.com/andwn/cave-story-md |
-| romarr | 601 | https://github.com/BlizzHacker/romarr |
+| romarr | 612 | https://github.com/BlizzHacker/romarr |
 | DreamShell | 571 | https://github.com/DC-SWAT/DreamShell |
 | esplay-retro-emulation | 532 | https://github.com/pebri86/esplay-retro-emulation |
 | spaceShooter | 527 | https://github.com/tasdikrahman/spaceShooter |
 | game-and-watch-retro-go | 493 | https://github.com/kbeckmann/game-and-watch-retro-go |
 | opensurge | 490 | https://github.com/alemart/opensurge |
-| EmuFive | 435 | https://github.com/blue0x1/EmuFive |
+| EmuFive | 438 | https://github.com/blue0x1/EmuFive |
 | PS5X360 | 431 | https://github.com/BrinooTk/PS5X360 |
 | picotool | 408 | https://github.com/dansanderson/picotool |
 | Celeste-Classic-GBA | 405 | https://github.com/JeffRuLz/Celeste-Classic-GBA |
-| RetroPlug | 400 | https://github.com/tommitytom/RetroPlug |
+| RetroPlug | 401 | https://github.com/tommitytom/RetroPlug |
 | NFSU2Recomp | 395 | https://github.com/TalhaMudo/NFSU2Recomp |
 | hUGETracker | 380 | https://github.com/SuperDisk/hUGETracker |
 | 240pTestSuite | 377 | https://github.com/ArtemioUrbina/240pTestSuite |
@@ -67,7 +67,7 @@ Top 50 of 2303 repositories found across all GitHub queries.
 
 ## Stats
 
-NEW=0  BLOCKED=5  SOURCES=12  RAW=9957  KNOWN=71  SEEN=168  GH_QUERIES=90  GH_REQUESTS=157  GH_REPOS=2303
+NEW=0  BLOCKED=5  SOURCES=12  RAW=9965  KNOWN=71  SEEN=168  GH_QUERIES=90  GH_REQUESTS=157  GH_REPOS=2305
 
 ## Blocked / manual check
 
